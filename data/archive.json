@@ -1290,7 +1290,9 @@
           "telemetry": "🚨 CRITICAL FILTER BREACH ALERT. The molecular diagnostics innovator suffered a severe, high-volume tracking breakdown to slide down 8.54% and close at $378.92 as institutional desks aggressively cleared health sector beta. The vertical drop has completely fractured the pattern's structural support bounds, pushing it deep past the 5% filter limits and forcing its immediate extraction from the scanner database tracking array. (https://www.globalbankingandfinance.com/natera-ntra-falls-2026-11-02/)."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-10-30T20:00:00+00:00",
       "header": "Friday, October 30, 2026's Report",
@@ -1367,9 +1369,7 @@
           "telemetry": "The molecular diagnostics innovator fiercely preserved its elite relative strength posture ahead of the weekend, absorbing minor index drag to drop fractionally to $129.50. Institutional supply pools remain deeply restricted by top-tier funds, anchoring the pattern a razor-thin 0.38% below its core macro pivot buy point zone as transaction volume dried up perfectly."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-10-29T20:00:00+00:00",
       "header": "Thursday, October 29, 2026's Report",
@@ -5452,7 +5452,9 @@
           "telemetry": "Suffered under the consumer discretionary sector's steep declines. Fell back into the middle-half of its structure, widening out to 5.4% below its apex trigger, which temporarily violates our tight 5% watchlist parameter."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-08-31T20:00:00+00:00",
       "header": "Monday, August 31, 2026's Report",
@@ -5594,9 +5596,7 @@
           "telemetry": "Defied Monday's retail downturn by tightening its price spread. Slicing directly toward its apex, sitting 2.9% below its $49.80 pivot buy point."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-08-28T20:00:00+00:00",
       "header": "Friday, August 28, 2026's Report",
