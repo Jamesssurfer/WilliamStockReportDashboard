@@ -1,5 +1,94 @@
 [
   {
+    "timestamp": "2026-11-30T20:00:00+00:00",
+    "header": "Monday, November 30, 2026's Report",
+    "headline": "A sustained artificial intelligence and data-storage rally lifts the Nasdaq Composite 1.45% to close out Wall Street's most volatile month since April 2025, though all three major benchmarks still finish November with monthly losses. Fixed-income desks recorded modest safe-haven outflows as institutional traders priced in further Federal Reserve tightening ahead of Friday's November jobs report, pushing the benchmark 10-year U.S. Treasury yield up slightly to close near 4.96%. Concurrently, global energy benchmarks settled mixed following Sunday's OPEC+ decision to defer 2027 production quota discussions, leaving front-month international Brent crude futures near $90.67 a barrel—capping a steep 13.5% monthly decline despite ongoing Strait of Hormuz tanker threats. (https://www.cnbc.com/quotes/US10Y), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,344.73",
+        "change": "+47.24 pts",
+        "pct": "+0.65%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index stalled just shy of its 200-day moving average (intraday high of 7,368.68) on Day 5 of its attempted rally, as post-holiday aggregate volume remained beneath the 20-day institutional baseline and left the index down 3.1% for November. (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,479.21",
+        "change": "+349.71 pts",
+        "pct": "+1.45%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Surging memory chipmakers, neocloud providers, and a nearly 16% pop in Anthropic extended last week's rebound, though lackluster institutional volume failed to trigger a formal Follow-Through Day and left the index down 3.8% for the month. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,815.10",
+        "change": "+23.75 pts",
+        "pct": "+0.10%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board finished virtually flat on subdued volume as gains across communication services and technology offset defensive rotation out of healthcare, consumer staples, and energy. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$218.55",
+        "change": "+0.17 pts",
+        "pct": "+0.08%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Stripped of mega-cap AI hardware leadership, broad market participation remained flat under the hood with a roughly even split between advancing and declining NYSE issues."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$106.40",
+        "change": "+1.35 pts",
+        "pct": "+1.28%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms executed steady accumulation across mid-tier data storage and cybersecurity nodes, keeping the scanner locked under defensive rules until a high-volume Follow-Through Day confirms sustainable institutional demand."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "STX",
+        "company": "Seagate Technology Holdings",
+        "sector": "Technology",
+        "industry": "Computer Hardware & Storage",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$132.40",
+        "pct": "+10.50%",
+        "action": "Exploded past its horizontal chart ceiling on surging institutional volume alongside Western Digital (+10%) and Micron (+7%) as enterprise data-storage demand accelerated. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
+      },
+      {
+        "rank": 2,
+        "ticker": "PANW",
+        "company": "Palo Alto Networks, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$394.80",
+        "pct": "+10.00%",
+        "action": "Vaulted past secondary resistance on heavy block accumulation volume alongside CrowdStrike (+8%), extending cybersecurity's post-earnings leadership run. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "GOOGL",
+        "company": "Alphabet Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "$295.16",
+        "pct": "+7.35%",
+        "action": "Uncoupled from lagging mega-cap software peers like Microsoft (-1.15%) to reclaim key moving averages on 68.8 million shares (+109% above average), leading all Dow components higher. (https://www.theglobeandmail.com/investing/markets/stocks/MSFT/pressreleases/9065097/stock-market-today-nov-30-alphabet-jumps-735-as-investors-rotate-back-into-ai-linked-mega-caps/), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
+      }
+    ],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-11-27T20:00:00+00:00",
     "header": "Friday, November 27, 2026's Report",
     "headline": "A powerful semiconductor and artificial intelligence rebound lifts Wall Street in a holiday-shortened Black Friday session, propelling the Nasdaq Composite up 2.31% and capping the market's strongest weekly advance since April 2025 [How major US stock indexes fared Friday 11/27/2026, Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply ...]. Fixed-income desks recorded steady safe-haven outflows as upbeat equity sentiment and expectations of a December Federal Reserve rate hike pushed the benchmark 10-year U.S. Treasury yield up 9 basis points to close at 4.94%. Concurrently, global energy benchmarks pulled back sharply from Thursday's holiday gains as Persian Gulf crude shipments recovered ahead of Sunday's OPEC+ policy meeting, dragging front-month international Brent crude futures down 2.48% to settle at $94.00 a barrel.",
@@ -301,95 +390,6 @@
         "price": "$82.29",
         "pct": "+6.70%",
         "action": "Completely uncoupled from a 7.9% plunge across the broader semiconductor index to clear its intermediate pivot buy trigger on expanding institutional volume [Today's Market Recap: Nasdaq Falls Nearly 1.5%, Nvidia ..., S&P 500 Top Movers: Nov. 24, 2026 Gainers and Losers]."
-      }
-    ],
-    "pre_breakout_watchlist": []
-  },
-  {
-    "timestamp": "2026-11-23T20:00:00+00:00",
-    "header": "Monday, November 23, 2026's Report",
-    "headline": "The surprise reinstatement of Jensen Huang (https://www.google.com/search?kgmid=%2Fm%2F06n774&q=Can+i+Have+23+November+report%3F+jensen+huang) as Nvidia CEO ignites an explosive artificial intelligence relief rally, propelling the S&P 500 out of correction territory and lifting the Nasdaq Composite 6.51% in its best single-day surge since April 2025. Fixed-income desks recorded modest safe-haven outflows as institutional capital rotated aggressively back into risk assets, leaving the benchmark 10-year U.S. Treasury yield hovering near 4.95%. Concurrently, global energy benchmarks dropped sharply to three-month lows after Libya reopened its Sharara pipeline and U.S.-Iran diplomatic optimism eased supply fears, dragging front-month international Brent crude futures down 3.46% to settle at $89.37 a barrel. (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html), (https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.nationthailand.com/news/world/40073845).",
-    "market_status": "",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,237.17",
-        "change": "+326.78 pts",
-        "pct": "+4.73%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index snapped a seven-day losing streak and exited correction territory, though aggregate exchange volume (4.25 billion shares) fell below Friday's liquidation spike and the 20-day institutional baseline. (https://www.washingtonpost.com/business/2026/11/23/wall-street-stocks-dow-nasdaq/5a7bcea0-e785-11f1-8db0-6f1e3c389e7c_story.html), (https://sg.finance.yahoo.com/quote/%5EGSPC/history/), (https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/)."
-      },
-      {
-        "name": "Nasdaq Composite (.IXIC)",
-        "value": "24,089.56",
-        "change": "+1,471.82 pts",
-        "pct": "+6.51%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Surging semiconductor and neocloud providers—led by Nvidia's record $952 billion market-cap jump and a 14% surge in the PHLX Semiconductor Index—logged Day 1 of an attempted rally while legacy distribution counts remained locked at maximum levels. (https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026)."
-      },
-      {
-        "name": "NYSE Composite (.NYA)",
-        "value": "23,145.60",
-        "change": "+487.78 pts",
-        "pct": "+2.15%",
-        "distribution_days": 14,
-        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Broad industrial, financial, and cyclical conglomerates rebounded strongly off Friday's lows on moderate turnover, though energy producers lagged amid falling crude benchmarks. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026), (https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html), (https://www.nationthailand.com/news/world/40073845)."
-      },
-      {
-        "name": "Invesco S&P 500 Equal Weight (RSP)",
-        "value": "$211.90",
-        "change": "+4.46 pts",
-        "pct": "+2.15%",
-        "distribution_days": 13,
-        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Market breadth improved substantially under the hood as advancing issues outpaced declining counters by more than 3-to-1 across the New York Stock Exchange."
-      },
-      {
-        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
-        "value": "$104.25",
-        "change": "+5.90 pts",
-        "pct": "+6.00%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms executed aggressive short-covering across mid-tier AI hardware and memory nodes, though the scanner remains locked under defensive rules until a verified follow-through day registers. (https://www.chartmill.com/news/IP/Chartmill-59068-SP-500-Top-Movers-for-Nov-23-2026-Gainers-and-Losers), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026)."
-      }
-    ],
-    "sector_led_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "MU",
-        "company": "Micron Technology, Inc.",
-        "sector": "Technology",
-        "industry": "Semiconductors",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 2",
-        "price": "$708.66",
-        "pct": "+19.20%",
-        "action": "Vaulted past near-term resistance on surging institutional accumulation volume after securing new multi-year customer memory supply agreements amid the AI sector rebound. (https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/), (https://www.chartmill.com/news/IP/Chartmill-59068-SP-500-Top-Movers-for-Nov-23-2026-Gainers-and-Losers)."
-      },
-      {
-        "rank": 2,
-        "ticker": "ZS",
-        "company": "Zscaler, Inc.",
-        "sector": "Technology",
-        "industry": "Software—Infrastructure",
-        "base_pattern": "Flat Base",
-        "base_stage": "Stage 1",
-        "price": "$248.50",
-        "pct": "+17.67%",
-        "action": "Exploded past its horizontal chart ceiling on massive institutional volume following an all-stock acquisition agreement from CrowdStrike valued at approximately $43.9 billion. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026), (https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/)."
-      }
-    ],
-    "divergent_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "TSLA",
-        "company": "Tesla, Inc.",
-        "sector": "Consumer Cyclical",
-        "industry": "Auto Manufacturers",
-        "base_pattern": "Cup-with-Handle",
-        "base_stage": "Stage 2",
-        "price": "$342.10",
-        "pct": "+11.46%",
-        "action": "Uncoupled from broader consumer discretionary lag to clear its intermediate handle pivot on heavy institutional accumulation volume following progress updates on commercializing autonomous driving. (https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/)."
       }
     ],
     "pre_breakout_watchlist": []
