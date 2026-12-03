@@ -1,5 +1,107 @@
 [
   {
+    "timestamp": "2026-12-02T20:00:00+00:00",
+    "header": "Wednesday, December 2, 2026's Report",
+    "headline": "Wall Street finishes mixed as renewed semiconductor and AI selling drags the Nasdaq Composite down 0.45%, while strong healthcare rotation lifts the Dow Jones Industrial Average to its seventh consecutive daily gain [Stock Market Dec. 2, 2026: Tech Stocks Pare Losses After ..., Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, Closing Look — Wednesday, December 2, 2026 - CappNotes]. Fixed-income desks recorded a steady session after November ADP private payrolls added 76,000 jobs in line with forecasts, leaving the benchmark 10-year U.S. Treasury yield hovering slightly higher near 5.07% ahead of Friday's nonfarm payrolls report [Closing Look — Wednesday, December 2, 2026 - CappNotes, US 10 Year Treasury Note Yield - Quote - Trading Economics, Morning wrap: AI rally meets rising bond yields (02.12.2026)]. Concurrently, global energy benchmarks climbed for a second straight day as renewed naval mine incidents near the Strait of Hormuz outweighed a 3.3-million-barrel weekly build in U.S. crude inventories, lifting front-month international Brent crude futures up 0.56% to settle at $95.32 a barrel [Closing Look — Wednesday, December 2, 2026 - CappNotes, Oil Prices Rise Despite Growing Global Supply Surplus - WSJ, Brent oil - Price - Chart - Historical Data - Trading Economics].",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,401.26",
+        "change": "-2.94 pts",
+        "pct": "-0.04%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index stalled fractionally below Tuesday's close on aggregate volume beneath its 20-day institutional baseline, avoiding an additional distribution day while defending its 200-day moving average [Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,689.01",
+        "change": "-111.04 pts",
+        "pct": "-0.45%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). High-beta chipmakers and memory providers—led by Nvidia (-3.0%) following CEO Jensen Huang's Capitol Hill testimony—pared steeper morning losses after Huang made a surprise GTC appearance, keeping volume muted [Stock Market Dec. 2, 2026: Tech Stocks Pare Losses After ..., Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls]."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,985.40",
+        "change": "+95.80 pts",
+        "pct": "+0.40%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board outperformed cleanly on moderate volume, propelled by surging healthcare, biotech, and industrial machinery leaders offsetting mega-cap tech drag [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$220.48",
+        "change": "+1.03 pts",
+        "pct": "+0.47%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Broad market breadth remained firmly constructive under the hood as S&P 500 advancing issues outnumbered decliners 323 to 176 despite weakness in cap-weighted tech [Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$107.25",
+        "change": "-0.65 pts",
+        "pct": "-0.60%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms trimmed gains across mid-tier memory and optical networking nodes on subdued turnover, keeping the scanner locked under defensive rules until a high-volume Follow-Through Day registers [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls]."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "HUM",
+        "company": "Humana Inc.",
+        "sector": "Healthcare",
+        "industry": "Healthcare Plans",
+        "base_pattern": "Flat Base",
+        "base_stage": "Stage 1",
+        "price": "$436.10",
+        "pct": "+6.20%",
+        "action": "Vaulted past its horizontal resistance shelf on surging institutional volume to lead all S&P 500 gainers as healthcare climbed nearly 2% across the board [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+      },
+      {
+        "rank": 2,
+        "ticker": "MRNA",
+        "company": "Moderna, Inc.",
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$251.28",
+        "pct": "+5.35%",
+        "action": "Cleared its intermediate handle buy trigger on heavy block accumulation volume alongside Amgen (+3.55%) following solid tumor oncology pipeline updates [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "LII",
+        "company": "Lennox International Inc.",
+        "sector": "Industrials",
+        "industry": "Building Products & Equipment",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$354.31",
+        "pct": "+4.99%",
+        "action": "Completely uncoupled from broader index hesitation to blast past its near-term chart ceiling on expanding institutional accumulation volume [S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "APH",
+        "company": "Amphenol Corporation",
+        "sector": "Technology",
+        "industry": "Electronic Components",
+        "base_pattern": "Flat Base",
+        "base_stage": "Stage 2",
+        "pivot_price": "",
+        "distance_to_pivot": "2.20%",
+        "telemetry": "The interconnect and sensor leader demonstrated strong relative insulation during Wednesday's semiconductor pullback, holding tightly above its 21-day exponential moving average. Daily trading volume dried up well below average as overhead supply remained tightly absorbed by tier-1 desks. Price action sits anchored a precise 2.20% below its primary horizontal buy pivot, keeping it squarely inside our strict 5% tracking filter."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T20:00:00+00:00",
     "header": "Tuesday, December 1, 2026's Report",
     "headline": "A sustained artificial intelligence and semiconductor rally propels Wall Street into December on a strong note, lifting the S&P 500 back above its 200-day moving average for the first time since mid-November [Stock Market News From Dec. 1, 2026 - Barron's]. Fixed-income desks recorded renewed selling pressure after stronger-than-expected ISM manufacturing (55.4) and October JOLTS job openings (7.74 million) fueled Federal Reserve rate-hike wagers, pushing the benchmark 10-year U.S. Treasury yield up 10 basis points to close at 5.05% [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ, Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]. Concurrently, global energy benchmarks surged sharply following fresh Iranian attacks on commercial shipping in the Strait of Hormuz, lifting front-month international Brent crude futures up 4.8% to settle at $94.79 a barrel [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ].",
@@ -328,95 +430,6 @@
     ],
     "sector_led_breakouts": [],
     "divergent_breakouts": [],
-    "pre_breakout_watchlist": []
-  },
-  {
-    "timestamp": "2026-11-25T20:00:00+00:00",
-    "header": "Wednesday, November 25, 2026's Report",
-    "headline": "Wall Street stages a dramatic late-session recovery to erase steep morning AI-driven losses ahead of the Thanksgiving holiday, leaving the S&P 500 and Nasdaq Composite only marginally lower while lifting the blue-chip Dow to a third straight gain. Hotter-than-expected October Core PCE inflation at 3.3% year-over-year, an upward revision to third-quarter GDP, and fresh U.S. Section 301 tariff proposals on 14 trading partners initially triggered intense morning de-risking across artificial intelligence leaders. Fixed-income desks recorded a strong flight-to-safety coupon bid ahead of the long holiday weekend, pulling the benchmark 10-year U.S. Treasury yield down 6 basis points to close at 4.85%. Concurrently, global energy benchmarks jumped sharply following a Houthi attack on Saudi Arabia's Ras Tanura refinery, lifting front-month international Brent crude futures up 3.51% to settle at $94.61 a barrel. (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html), (https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey), (https://cappnotes.substack.com/p/closing-look-wednesday-november-25), (https://thebusinessjournal.com/wall-street-ai-stock-sell-off-inflation-tariffs/).",
-    "market_status": "",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,182.78",
-        "change": "-18.31 pts",
-        "pct": "-0.25%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index erased a 3.2% intraday plunge on pre-holiday exchange volume falling below the 20-day institutional baseline, sparing it from adding another distribution day. (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains), (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html)."
-      },
-      {
-        "name": "Nasdaq Composite (.IXIC)",
-        "value": "23,585.80",
-        "change": "-147.73 pts",
-        "pct": "-0.62%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). High-beta chipmakers—led by a 3.91% slide in Nvidia after S&P Global placed its credit rating on CreditWatch Negative—dragged the index down 4.6% early before afternoon dip-buying trimmed losses on lighter holiday volume. (https://cappnotes.substack.com/p/closing-look-wednesday-november-25), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-25-2026), (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains)."
-      },
-      {
-        "name": "NYSE Composite (.NYA)",
-        "value": "23,412.60",
-        "change": "+57.90 pts",
-        "pct": "+0.25%",
-        "distribution_days": 14,
-        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board outperformed cleanly on subdued pre-Thanksgiving turnover, buoyed by strong defensive inflows into basic materials, energy producers, and real estate. (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains)."
-      },
-      {
-        "name": "Invesco S&P 500 Equal Weight (RSP)",
-        "value": "$214.85",
-        "change": "+1.40 pts",
-        "pct": "+0.66%",
-        "distribution_days": 13,
-        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Stripped of mega-cap technology drag, broad market breadth turned overwhelmingly positive under the hood as the majority of S&P 500 components finished in the green. (https://cappnotes.substack.com/p/closing-look-wednesday-november-25)."
-      },
-      {
-        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
-        "value": "$102.30",
-        "change": "-0.50 pts",
-        "pct": "-0.49%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms executed midday short-covering across mid-tier software and networking nodes on lower volume, keeping the scanner locked under maximum defensive rules. (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains)."
-      }
-    ],
-    "sector_led_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "BG",
-        "company": "Bunge Global SA",
-        "sector": "Consumer Defensive",
-        "industry": "Farm Products",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 1",
-        "price": "$88.75",
-        "pct": "+5.58%",
-        "action": "Vaulted past its horizontal resistance shelf on strong institutional accumulation volume as materials and agricultural commodities led S&P 500 sector gainers. (https://www.chartmill.com/news/PWR/Chartmill-59190-SP-500-Top-Movers-November-25-2026-Gainers-and-Losers), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-down-but-well-off-lows-as-investors-buy-bargains), (https://cappnotes.substack.com/p/closing-look-wednesday-november-25)."
-      },
-      {
-        "rank": 2,
-        "ticker": "EXE",
-        "company": "Expand Energy Corporation",
-        "sector": "Energy",
-        "industry": "Oil & Gas E&P",
-        "base_pattern": "Flat Base",
-        "base_stage": "Stage 1",
-        "price": "$86.17",
-        "pct": "+5.02%",
-        "action": "Cleared its intermediate pivot buy trigger on expanding block demand, supercharged by surging crude benchmarks following Middle East refinery supply disruptions. (https://cappnotes.substack.com/p/closing-look-wednesday-november-25), (https://www.chartmill.com/news/PWR/Chartmill-59190-SP-500-Top-Movers-November-25-2026-Gainers-and-Losers)."
-      }
-    ],
-    "divergent_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "HPQ",
-        "company": "HP Inc.",
-        "sector": "Technology",
-        "industry": "Computer Hardware",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 2",
-        "price": "$30.95",
-        "pct": "+10.79%",
-        "action": "Completely uncoupled from broad semiconductor and AI software weakness to blast past its primary chart ceiling on massive institutional volume, pacing all S&P 500 gainers. (https://www.chartmill.com/news/PWR/Chartmill-59190-SP-500-Top-Movers-November-25-2026-Gainers-and-Losers)."
-      }
-    ],
     "pre_breakout_watchlist": []
   }
 ]
