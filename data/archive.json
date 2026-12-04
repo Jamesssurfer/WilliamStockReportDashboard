@@ -1,6 +1,57 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-26T20:00:00+00:00",
+      "header": "Thursday, November 26, 2026's Report",
+      "headline": "U.S. equity and fixed-income markets are closed in observance of the Thanksgiving Day holiday, freezing all domestic institutional distribution counts and attempted rally timers ahead of Friday's abbreviated trading session. Cash U.S. Treasury desks remained shuttered with the benchmark 10-year yield anchored at Wednesday's 4.85% close, while overnight equity futures ticked modestly higher (+0.6% to +0.7%) ahead of Black Friday's 1:00 PM ET closing bell. Overseas energy trading remained active despite the U.S. holiday, lifting front-month international Brent crude futures up 2.07% to settle at $96.57 a barrel after reports of naval mine strikes on tankers in the Strait of Hormuz and drone attacks near Saudi Arabia's Ras Tanura refinery ahead of Sunday's OPEC+ policy meeting. (https://www.nyse.com/markets/hours-calendars), (https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-today-thanksgiving-and-black-friday-151405274.html), (https://ycharts.com/indicators/10_year_treasury_rate), (https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.nationthailand.com/news/world/40073981).",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,182.78",
+          "change": "",
+          "pct": "",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Exchange floors remained dark for Thanksgiving, keeping the index frozen on Day 3 of its attempted rally with zero institutional volume recorded. (https://www.ic.com/blog/general-market-analysis-26-november-2026-ic/), (https://www.nyse.com/markets/hours-calendars)."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "23,585.80",
+          "change": "",
+          "pct": "",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Growth technology corridors remained offline for the federal holiday, holding the index at maximum distribution levels ahead of Friday's shortened 3.5-hour session. (https://www.instagram.com/p/DgI5ZMADlBx/), (https://www.ic.com/blog/general-market-analysis-26-november-2026-ic/), (https://www.nyse.com/markets/hours-calendars)."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "23,412.60",
+          "change": "",
+          "pct": "",
+          "distribution_days": 14,
+          "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Traditional industrial, financial, and energy groups remained stationary with NYSE trading hours closed for the holiday. (https://www.nyse.com/markets/hours-calendars)."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$214.85",
+          "change": "",
+          "pct": "",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Broad market breadth telemetry remained paused at Wednesday's constructive close with zero NYSE advancing or declining prints registered. (https://www.nyse.com/markets/hours-calendars)."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "$102.30",
+          "change": "",
+          "pct": "",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Algorithmic baskets remained idle during the U.S. holiday closure, keeping the scanner locked under maximum defensive rules. (https://www.nyse.com/markets/hours-calendars)."
+        }
+      ],
+      "sector_led_breakouts": [],
+      "divergent_breakouts": [],
+      "pre_breakout_watchlist": []
+    },
+    {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
       "headline": "Wall Street stages a dramatic late-session recovery to erase steep morning AI-driven losses ahead of the Thanksgiving holiday, leaving the S&P 500 and Nasdaq Composite only marginally lower while lifting the blue-chip Dow to a third straight gain. Hotter-than-expected October Core PCE inflation at 3.3% year-over-year, an upward revision to third-quarter GDP, and fresh U.S. Section 301 tariff proposals on 14 trading partners initially triggered intense morning de-risking across artificial intelligence leaders. Fixed-income desks recorded a strong flight-to-safety coupon bid ahead of the long holiday weekend, pulling the benchmark 10-year U.S. Treasury yield down 6 basis points to close at 4.85%. Concurrently, global energy benchmarks jumped sharply following a Houthi attack on Saudi Arabia's Ras Tanura refinery, lifting front-month international Brent crude futures up 3.51% to settle at $94.61 a barrel. (https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html), (https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey), (https://cappnotes.substack.com/p/closing-look-wednesday-november-25), (https://thebusinessjournal.com/wall-street-ai-stock-sell-off-inflation-tariffs/).",
@@ -356,7 +407,9 @@
           "telemetry": "🚨 CRITICAL FILTER BREACH ALERT. The specialty retailer finally succumbed to broad index liquidation pressure, sliding -2.46% to close at $223.36 on lighter volume of 238,677 shares. This pullback pushes price action 5.48% below its primary buy point pivot, breaching our strict 5% proximity limit and forcing its immediate removal from the active watch array. (https://finance.yahoo.com/quote/FIVE/history/)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -446,9 +499,7 @@
           "telemetry": "The specialty retailer demonstrated strong relative insulation by holding tightly near its 21-day exponential moving average despite a 3% sell-off across the broader consumer discretionary sector [Two Big Debuts Fail To Boost Stocks - WSJ]. Daily trading volume dried up well below average as institutional supply remained tightly absorbed alongside off-price peers Target and TJX [November 19, 2026 U.S. equities ended sharply lower on ...]. Price action sits anchored a precise 3.10% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
@@ -1404,7 +1455,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-03T20:00:00+00:00",
       "header": "Tuesday, November 3, 2026's Report",
@@ -1468,9 +1521,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-02T20:00:00+00:00",
       "header": "Monday, November 2, 2026's Report",
@@ -5187,7 +5238,9 @@
           "telemetry": "Fell back -1.90% as consumer retail clusters experienced broad holiday-shortened paring. The asset has loosened its structure slightly, settling 5.0% below its apex trigger point."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-04T20:00:00+00:00",
       "header": "Friday, September 4, 2026's Report",
@@ -5317,9 +5370,7 @@
           "telemetry": "Defied general retail sector tracking by advancing +0.45% on Friday. It continues to grip its 50-day moving average tightly as structural support, setting up 3.1% below its technical apex trigger."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-03T20:00:00+00:00",
       "header": "Thursday, September 3, 2026's Report",
