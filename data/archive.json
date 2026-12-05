@@ -1404,7 +1404,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-05T20:00:00+00:00",
       "header": "Thursday, November 5, 2026's Report",
@@ -1455,9 +1457,7 @@
       "sector_led_breakouts": [],
       "divergent_breakouts": [],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-04T20:00:00+00:00",
       "header": "Wednesday, November 4, 2026's Report",
