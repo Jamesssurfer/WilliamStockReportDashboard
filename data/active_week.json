@@ -1,5 +1,94 @@
 [
   {
+    "timestamp": "2026-12-07T20:00:00+00:00",
+    "header": "Monday, December 7, 2026's Report",
+    "headline": "Wall Street opens the week under broad selling pressure as a delayed Nvidia quarterly filing disclosing internal control weaknesses, terminated Tesla–SpaceX merger talks, and a downward forecast for 2030 data-center capital expenditure drag the Nasdaq Composite down 1.49% and push the S&P 500 down 1.02% ahead of this week's Federal Reserve policy meeting. Fixed-income desks recorded a steady pre-FOMC bid ahead of a $58 billion 3-year Treasury note auction, easing the benchmark 10-year U.S. Treasury yield down 2 basis points to settle near 5.00%. Concurrently, international energy benchmarks retreated for a third consecutive session as Q4 global surplus projections and deep Saudi Aramco pricing discounts for Asian buyers outweighed fresh UKMTO tanker projectile warnings in the Strait of Hormuz, dragging front-month Brent crude futures down 1.90% to settle at $89.89 a barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,222.54",
+        "change": "-74.53 pts",
+        "pct": "-1.02%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark extended Friday's break below its 200-day moving average to settle at its lowest close since November 25, though muted Monday institutional turnover spared the index from adding a fresh distribution day."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "23,826.04",
+        "change": "-360.74 pts",
+        "pct": "-1.49%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Heavy liquidation across semiconductors—led by Nvidia (-5.72%), AMD (-4.98%), and SanDisk (-11.35%)—weighed on the composite on lighter overall volume compared to Friday's session, keeping the attempted rally locked under defensive rules without a Follow-Through Day."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,973.80",
+        "change": "-33.55 pts",
+        "pct": "-0.14%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The broader exchange held up considerably better than growth benchmarks as gains across cable communications, managed healthcare, and real estate cushioned industrial and tech drag."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$217.78",
+        "change": "-2.00 pts",
+        "pct": "-0.91%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Equal-weight large caps pulled back alongside broad market de-risking ahead of Wednesday's FOMC rate decision, though year-to-date relative strength continues outpacing cap-weighted benchmarks."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$103.90",
+        "change": "-1.55 pts",
+        "pct": "-1.47%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Broad equal-weight tech distribution continued on subdued volume as AI server, memory, and power infrastructure components unwound prior gains."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "CHTR",
+        "company": "Charter Communications, Inc.",
+        "sector": "Communication Services",
+        "industry": "Telecom & Cable Services",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$160.02",
+        "pct": "+6.50%",
+        "action": "Surged past intermediate horizontal resistance on heavy institutional volume alongside broadband peers after management outlined a $2 billion operational transformation and subscriber growth strategy at the UBS Global Media and Communications Conference."
+      },
+      {
+        "rank": 2,
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "",
+        "pct": "",
+        "action": "$650.60 (+3.98% / +4.43% intraday peak). Reclaimed its right-side handle pivot on 15.75 million shares—well above its 10.5M–13.6M recent daily average—decoupling cleanly from semiconductor and AI hardware liquidation as capital rotated into mega-cap digital advertising leaders."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "APP",
+        "company": "AppLovin Corporation",
+        "sector": "Technology",
+        "industry": "Software—Application",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$408.20",
+        "pct": "+5.34%",
+        "action": "Completely defied broader technology sector selling to clear its secondary handle resistance ahead of Tuesday's fireside chat at the 55th Annual Nasdaq Investor Conference, building on post-SEC-investigation relief and aggressive share buybacks."
+      }
+    ],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-04T20:00:00+00:00",
     "header": "Friday, December 4, 2026's Report",
     "headline": "A steep sell-off across semiconductors and mega-cap artificial intelligence leaders drags the Nasdaq Composite down 2.37% and snaps the S&P 500's hold above its 200-day moving average, following reports of a delayed Nvidia 10-Q filing, OpenAI revenue shortfalls, and an unexpected November payrolls contraction. Fixed-income desks recorded a steady safe-haven bid after November Nonfarm Payrolls showed U.S. employers shed 6,000 jobs (versus expectations for +86,000), pulling the benchmark 10-year U.S. Treasury yield down 7 basis points to settle near 5.02%. Concurrently, global energy benchmarks retreated as rising U.S. crude inventories and 2027 oversupply concerns outweighed Persian Gulf maritime threats, dragging front-month international Brent crude futures down 1.41% to settle at $91.63 a barrel (with the spot contract at $91.44). (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html).",
@@ -406,94 +495,5 @@
         "telemetry": "The interconnect and sensor leader demonstrated strong institutional accumulation by holding tightly above its 21-day exponential moving average during Tuesday's AI hardware surge [Nasdaq, S&P 500 Start December Off Strong]. Daily trading volume dried up constructively below average as overhead supply remained tightly absorbed by tier-1 funds. Price action sits anchored a precise 1.95% below its primary horizontal buy pivot, placing it back onto our active pre-breakout watch array within the strict 5% filter."
       }
     ]
-  },
-  {
-    "timestamp": "2026-11-30T20:00:00+00:00",
-    "header": "Monday, November 30, 2026's Report",
-    "headline": "A sustained artificial intelligence and data-storage rally lifts the Nasdaq Composite 1.45% to close out Wall Street's most volatile month since April 2025, though all three major benchmarks still finish November with monthly losses. Fixed-income desks recorded modest safe-haven outflows as institutional traders priced in further Federal Reserve tightening ahead of Friday's November jobs report, pushing the benchmark 10-year U.S. Treasury yield up slightly to close near 4.96%. Concurrently, global energy benchmarks settled mixed following Sunday's OPEC+ decision to defer 2027 production quota discussions, leaving front-month international Brent crude futures near $90.67 a barrel—capping a steep 13.5% monthly decline despite ongoing Strait of Hormuz tanker threats. (https://www.cnbc.com/quotes/US10Y), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c).",
-    "market_status": "",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,344.73",
-        "change": "+47.24 pts",
-        "pct": "+0.65%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index stalled just shy of its 200-day moving average (intraday high of 7,368.68) on Day 5 of its attempted rally, as post-holiday aggregate volume remained beneath the 20-day institutional baseline and left the index down 3.1% for November. (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
-      },
-      {
-        "name": "Nasdaq Composite (.IXIC)",
-        "value": "24,479.21",
-        "change": "+349.71 pts",
-        "pct": "+1.45%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Surging memory chipmakers, neocloud providers, and a nearly 16% pop in Anthropic extended last week's rebound, though lackluster institutional volume failed to trigger a formal Follow-Through Day and left the index down 3.8% for the month. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)."
-      },
-      {
-        "name": "NYSE Composite (.NYA)",
-        "value": "23,815.10",
-        "change": "+23.75 pts",
-        "pct": "+0.10%",
-        "distribution_days": 14,
-        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board finished virtually flat on subdued volume as gains across communication services and technology offset defensive rotation out of healthcare, consumer staples, and energy. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)."
-      },
-      {
-        "name": "Invesco S&P 500 Equal Weight (RSP)",
-        "value": "$218.55",
-        "change": "+0.17 pts",
-        "pct": "+0.08%",
-        "distribution_days": 13,
-        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Stripped of mega-cap AI hardware leadership, broad market participation remained flat under the hood with a roughly even split between advancing and declining NYSE issues."
-      },
-      {
-        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
-        "value": "$106.40",
-        "change": "+1.35 pts",
-        "pct": "+1.28%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms executed steady accumulation across mid-tier data storage and cybersecurity nodes, keeping the scanner locked under defensive rules until a high-volume Follow-Through Day confirms sustainable institutional demand."
-      }
-    ],
-    "sector_led_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "STX",
-        "company": "Seagate Technology Holdings",
-        "sector": "Technology",
-        "industry": "Computer Hardware & Storage",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 1",
-        "price": "$132.40",
-        "pct": "+10.50%",
-        "action": "Exploded past its horizontal chart ceiling on surging institutional volume alongside Western Digital (+10%) and Micron (+7%) as enterprise data-storage demand accelerated. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
-      },
-      {
-        "rank": 2,
-        "ticker": "PANW",
-        "company": "Palo Alto Networks, Inc.",
-        "sector": "Technology",
-        "industry": "Software—Infrastructure",
-        "base_pattern": "Cup-with-Handle",
-        "base_stage": "Stage 2",
-        "price": "$394.80",
-        "pct": "+10.00%",
-        "action": "Vaulted past secondary resistance on heavy block accumulation volume alongside CrowdStrike (+8%), extending cybersecurity's post-earnings leadership run. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
-      }
-    ],
-    "divergent_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "GOOGL",
-        "company": "Alphabet Inc.",
-        "sector": "Communication Services",
-        "industry": "Internet Content & Information",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 2",
-        "price": "$295.16",
-        "pct": "+7.35%",
-        "action": "Uncoupled from lagging mega-cap software peers like Microsoft (-1.15%) to reclaim key moving averages on 68.8 million shares (+109% above average), leading all Dow components higher. (https://www.theglobeandmail.com/investing/markets/stocks/MSFT/pressreleases/9065097/stock-market-today-nov-30-alphabet-jumps-735-as-investors-rotate-back-into-ai-linked-mega-caps/), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712)."
-      }
-    ],
-    "pre_breakout_watchlist": []
   }
 ]
