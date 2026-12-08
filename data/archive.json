@@ -1,6 +1,108 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-01T20:00:00+00:00",
+      "header": "Tuesday, December 1, 2026's Report",
+      "headline": "A sustained artificial intelligence and semiconductor rally propels Wall Street into December on a strong note, lifting the S&P 500 back above its 200-day moving average for the first time since mid-November [Stock Market News From Dec. 1, 2026 - Barron's]. Fixed-income desks recorded renewed selling pressure after stronger-than-expected ISM manufacturing (55.4) and October JOLTS job openings (7.74 million) fueled Federal Reserve rate-hike wagers, pushing the benchmark 10-year U.S. Treasury yield up 10 basis points to close at 5.05% [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ, Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]. Concurrently, global energy benchmarks surged sharply following fresh Iranian attacks on commercial shipping in the Strait of Hormuz, lifting front-month international Brent crude futures up 4.8% to settle at $94.79 a barrel [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ].",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,404.20",
+          "change": "+59.47 pts",
+          "pct": "+0.81%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index reclaimed its 200-day moving average on Day 6 of its attempted rally [Stock Market News From Dec. 1, 2026 - Barron's], though aggregate exchange volume fell well below Monday's turnover and the 20-day institutional baseline [S&P 500 (^GSPC) historical data]."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "24,800.05",
+          "change": "+320.84 pts",
+          "pct": "+1.31%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). High-beta chipmakers and AI infrastructure names—led by AMD (+8%), Micron (+6%), and Nvidia (+2.7%) during CEO Jensen Huang's Capitol Hill hearings—pushed the index near exiting correction territory despite higher yields [Markets News, Dec. 1, 2026: S&P 500, Nasdaq Surge as AI ..., Stock Market News From Dec. 1, 2026 - Barron's]."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "23,889.60",
+          "change": "+87.80 pts",
+          "pct": "+0.37%",
+          "distribution_days": 14,
+          "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board advanced steadily on moderate volume, supported by surging energy producers and industrial machinery leaders offsetting healthcare drag [Stock Market News From Dec. 1, 2026 - Barron's, Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$219.45",
+          "change": "+0.90 pts",
+          "pct": "+0.41%",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Broad market participation remained constructive behind mega-cap AI hardware leadership, logging a positive advancing-to-declining ratio across the New York Stock Exchange."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "$107.90",
+          "change": "+1.50 pts",
+          "pct": "+1.41%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms executed broad accumulation across mid-tier data storage, memory, and neocloud providers, keeping the scanner locked under defensive rules until a high-volume Follow-Through Day confirms institutional demand [Markets News, Dec. 1, 2026: S&P 500, Nasdaq Surge as AI ...]."
+        }
+      ],
+      "sector_led_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "BE",
+          "company": "Bloom Energy Corporation",
+          "sector": "Industrials",
+          "industry": "Electrical Equipment & Parts",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 2",
+          "price": "$227.53",
+          "pct": "+18.09%",
+          "action": "Exploded past its horizontal chart ceiling on massive institutional volume to pace all S&P 500 gainers following reports that SpaceX plans to deploy 4.3 GW of its fuel cell systems for a $24 billion Texas super-compute center [Bloom Energy soars to top S&P leaderboard as investors ..., Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]."
+        },
+        {
+          "rank": 2,
+          "ticker": "DELL",
+          "company": "Dell Technologies Inc.",
+          "sector": "Technology",
+          "industry": "Computer Hardware",
+          "base_pattern": "Flat Base",
+          "base_stage": "Stage 2",
+          "price": "$162.40",
+          "pct": "+7.49%",
+          "action": "Vaulted past secondary resistance on heavy block accumulation volume alongside Super Micro Computer (+7%), fueled by accelerating AI server procurement [Markets News, Dec. 1, 2026: S&P 500, Nasdaq Surge as AI ..., Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]."
+        }
+      ],
+      "divergent_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "HOOD",
+          "company": "Robinhood Markets, Inc.",
+          "sector": "Financial Services",
+          "industry": "Capital Markets",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 1",
+          "price": "$42.85",
+          "pct": "+6.52%",
+          "action": "Uncoupled from broader financial sector lag to clear its intermediate handle pivot on heavy institutional volume after announcing plans to launch weekend trading in January [Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]."
+        }
+      ],
+      "pre_breakout_watchlist": [
+        {
+          "rank": 1,
+          "ticker": "APH",
+          "company": "Amphenol Corporation",
+          "sector": "Technology",
+          "industry": "Electronic Components",
+          "base_pattern": "Flat Base",
+          "base_stage": "Stage 2",
+          "pivot_price": "",
+          "distance_to_pivot": "1.95%",
+          "telemetry": "The interconnect and sensor leader demonstrated strong institutional accumulation by holding tightly above its 21-day exponential moving average during Tuesday's AI hardware surge [Nasdaq, S&P 500 Start December Off Strong]. Daily trading volume dried up constructively below average as overhead supply remained tightly absorbed by tier-1 funds. Price action sits anchored a precise 1.95% below its primary horizontal buy pivot, placing it back onto our active pre-breakout watch array within the strict 5% filter."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-11-30T20:00:00+00:00",
       "header": "Monday, November 30, 2026's Report",
       "headline": "A sustained artificial intelligence and data-storage rally lifts the Nasdaq Composite 1.45% to close out Wall Street's most volatile month since April 2025, though all three major benchmarks still finish November with monthly losses. Fixed-income desks recorded modest safe-haven outflows as institutional traders priced in further Federal Reserve tightening ahead of Friday's November jobs report, pushing the benchmark 10-year U.S. Treasury yield up slightly to close near 4.96%. Concurrently, global energy benchmarks settled mixed following Sunday's OPEC+ decision to defer 2027 production quota discussions, leaving front-month international Brent crude futures near $90.67 a barrel—capping a steep 13.5% monthly decline despite ongoing Strait of Hormuz tanker threats. (https://www.cnbc.com/quotes/US10Y), (https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c).",
@@ -317,7 +419,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-24T20:00:00+00:00",
       "header": "Tuesday, November 24, 2026's Report",
@@ -394,9 +498,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-23T20:00:00+00:00",
       "header": "Monday, November 23, 2026's Report",
@@ -5156,7 +5258,9 @@
           "telemetry": "⚠️ UNDER INTENSE WATCH. Dropped -1.35% on Thursday as chipmakers dragged general tech architecture back down. The price is stretching the lower boundary of its handle layout, positioning the equity exactly 6.3% below its primary $365.50 trigger point. This violates our standard 5% tracking rule. However, because its Relative Strength line remains locked near peak absolute levels, it will be given a 24-hour grace period to defend its 50-day moving average or face deletion."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-09T20:00:00+00:00",
       "header": "Wednesday, September 9, 2026's Report",
@@ -5286,9 +5390,7 @@
           "telemetry": "⚠️ REMOVED FROM ACTIVE WATCHLIST. Suffered severe liquidation alongside broad consumer discretionary themes. Broke structural support to settle 6.8% below its technical trigger point, failing to preserve the tight setup parameters required by the agent."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-08T20:00:00+00:00",
       "header": "Tuesday, September 8, 2026's Report",
