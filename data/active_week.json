@@ -1,5 +1,107 @@
 [
   {
+    "timestamp": "2026-12-08T20:00:00+00:00",
+    "header": "Tuesday, December 8, 2026's Report",
+    "headline": "A powerful surge in enterprise software and post-quantum cybersecurity leaders lifted the Nasdaq Composite 0.84% and the S&P 500 0.48% to snap a two-day tech slide, even as semiconductor hardware lagged ahead of Wednesday's FOMC rate decision. Fixed-income markets held tight ahead of the Federal Reserve's final 2026 policy announcement—where futures price in an ~95% probability of a 25 bps rate hike—keeping the benchmark 10-year U.S. Treasury yield steady at 5.01%–5.03% following Tuesday's $39 billion 10-year note auction. Meanwhile, global energy benchmarks rebounded from three-day lows as persistent Strait of Hormuz supply-route tensions offset softer 2027 demand forecasts, pushing front-month Brent crude futures up 0.97% to settle at $90.76 per barrel. (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://x.com/marketsday/status/2130472313447686372), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22), (https://ceoeconomy.com/article/markets-wrap-2026-12-08), (https://www.stl.news/stock-market-today-update-december-8-2026-530-pm-et/).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,257.08",
+        "change": "+34.54 pts",
+        "pct": "+0.48%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Rebounded off Monday's multi-week closing low but remains beneath its 200-day moving average on muted pre-Fed institutional volume below the 20-day baseline, leaving the attempted rally unconfirmed."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,026.10",
+        "change": "+200.07 pts",
+        "pct": "+0.84%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reclaimed the psychological 24,000 handle as software and cybersecurity names offset weakness in Nvidia (-0.8%), AMD (-2.3%), and Tesla (-0.9%), though lighter aggregate volume keeps defensive rules active without a Follow-Through Day. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026), (https://x.com/marketsday/status/2130472313447686372), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22)."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,794.36",
+        "change": "+10.70 pts",
+        "pct": "+0.05%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Finished virtually flat as industrial and networking strength offset drags in materials (-1.1%) and defensive utilities on below-average turnover. (https://www.nasdaq.com/articles/stock-market-today-dec-8-nasdaq-rebounds-microsoft-surges-4-and-ai-stocks-find-their), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22)."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$216.98",
+        "change": "-0.56 pts",
+        "pct": "-0.26%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Equal-weighted breadth lagged the cap-weighted index slightly on light volume (7.08M shares vs. 20-day average) as gains concentrated in mega-cap software and cybersecurity leaders. (https://sg.finance.yahoo.com/quote/RSP/), (https://x.com/marketsday/status/2130472313447686372)."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$104.73",
+        "change": "+0.88 pts",
+        "pct": "+0.85%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Tracked the composite rebound higher on software/security leadership, remaining locked under maximum defensive boundaries until a high-volume FTD triggers. (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22)."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "FTNT",
+        "company": "Fortinet, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (Cybersecurity)",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$184.56",
+        "pct": "+9.60%",
+        "action": "Surged decisively past its $178–$180 pivot resistance to lead S&P 500 cybersecurity gainers alongside CrowdStrike (CRWD +4.79%) and Palo Alto Networks (PANW +3.51% to all-time highs), fueled by analyst target hikes and accelerating enterprise hardware refresh demand for post-quantum encryption compliance. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12082026-12353945), (https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/), (https://www.barchart.com/story/news/9194712/how-to-play-the-rally-in-fortinet-stock)."
+      },
+      {
+        "rank": 2,
+        "ticker": "CSCO",
+        "company": "Cisco Systems, Inc.",
+        "sector": "Technology",
+        "industry": "Communication Equipment & Enterprise Security",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "$117.01",
+        "pct": "+5.76%",
+        "action": "Cleared its $114.07 prior peak on strong institutional volume after reporting record fiscal Q1 revenue ($18.5B, +24% YoY) and raising full-year FY27 hyperscaler AI infrastructure revenue guidance to $9 billion. (https://sg.finance.yahoo.com/quote/CSCO/history/), (https://www.chartmill.com/news/BAC/Chartmill-59645-Most-Active-SP-500-Stocks-on-Dec-8-NVDA-T-and-SNDK-Top-Volume), (https://www.ad-hoc-news.de/boerse/news/corporate-news/cisco-systems-stock-cisco-raises-fiscal-2027-guidance/70657679)."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "DDOG",
+        "company": "Datadog, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Application (Cloud Observability)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$188.88",
+        "pct": "+8.15%",
+        "action": "Decoupled sharply from beaten-down cloud peers on 175% of average daily volume (7.0M shares vs. 4.0M average) to reclaim key intermediate chart resistance following peer SailPoint's strong earnings and ahead of Datadog's Barclays technology conference presentation. (https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday/), (https://finance.yahoo.com/markets/stocks/articles/datadog-lost-36-since-september-125243690.html)."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$675.00",
+        "distance_to_pivot": "2.13%",
+        "telemetry": "Extended Monday's breakout build by rising +1.54% to $660.62 (intraday high $669.30) on above-average turnover of 16.87M shares, tightening right along the upper handle lip to sit 2.13% below its $675.00 primary horizontal buy pivot—well inside our strict 5.00% pre-breakout threshold. (https://stockanalysis.com/stocks/meta/history/)."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-07T20:00:00+00:00",
     "header": "Monday, December 7, 2026's Report",
     "headline": "Wall Street opens the week under broad selling pressure as a delayed Nvidia quarterly filing disclosing internal control weaknesses, terminated Tesla–SpaceX merger talks, and a downward forecast for 2030 data-center capital expenditure drag the Nasdaq Composite down 1.49% and push the S&P 500 down 1.02% ahead of this week's Federal Reserve policy meeting. Fixed-income desks recorded a steady pre-FOMC bid ahead of a $58 billion 3-year Treasury note auction, easing the benchmark 10-year U.S. Treasury yield down 2 basis points to settle near 5.00%. Concurrently, international energy benchmarks retreated for a third consecutive session as Q4 global surplus projections and deep Saudi Aramco pricing discounts for Asian buyers outweighed fresh UKMTO tanker projectile warnings in the Strait of Hormuz, dragging front-month Brent crude futures down 1.90% to settle at $89.89 a barrel.",
