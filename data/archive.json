@@ -1,6 +1,108 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-02T20:00:00+00:00",
+      "header": "Wednesday, December 2, 2026's Report",
+      "headline": "Wall Street finishes mixed as renewed semiconductor and AI selling drags the Nasdaq Composite down 0.45%, while strong healthcare rotation lifts the Dow Jones Industrial Average to its seventh consecutive daily gain [Stock Market Dec. 2, 2026: Tech Stocks Pare Losses After ..., Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, Closing Look — Wednesday, December 2, 2026 - CappNotes]. Fixed-income desks recorded a steady session after November ADP private payrolls added 76,000 jobs in line with forecasts, leaving the benchmark 10-year U.S. Treasury yield hovering slightly higher near 5.07% ahead of Friday's nonfarm payrolls report [Closing Look — Wednesday, December 2, 2026 - CappNotes, US 10 Year Treasury Note Yield - Quote - Trading Economics, Morning wrap: AI rally meets rising bond yields (02.12.2026)]. Concurrently, global energy benchmarks climbed for a second straight day as renewed naval mine incidents near the Strait of Hormuz outweighed a 3.3-million-barrel weekly build in U.S. crude inventories, lifting front-month international Brent crude futures up 0.56% to settle at $95.32 a barrel [Closing Look — Wednesday, December 2, 2026 - CappNotes, Oil Prices Rise Despite Growing Global Supply Surplus - WSJ, Brent oil - Price - Chart - Historical Data - Trading Economics].",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,401.26",
+          "change": "-2.94 pts",
+          "pct": "-0.04%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark index stalled fractionally below Tuesday's close on aggregate volume beneath its 20-day institutional baseline, avoiding an additional distribution day while defending its 200-day moving average [Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "24,689.01",
+          "change": "-111.04 pts",
+          "pct": "-0.45%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). High-beta chipmakers and memory providers—led by Nvidia (-3.0%) following CEO Jensen Huang's Capitol Hill testimony—pared steeper morning losses after Huang made a surprise GTC appearance, keeping volume muted [Stock Market Dec. 2, 2026: Tech Stocks Pare Losses After ..., Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls]."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "23,985.40",
+          "change": "+95.80 pts",
+          "pct": "+0.40%",
+          "distribution_days": 14,
+          "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board outperformed cleanly on moderate volume, propelled by surging healthcare, biotech, and industrial machinery leaders offsetting mega-cap tech drag [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$220.48",
+          "change": "+1.03 pts",
+          "pct": "+0.47%",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Broad market breadth remained firmly constructive under the hood as S&P 500 advancing issues outnumbered decliners 323 to 176 despite weakness in cap-weighted tech [Closing Look — Wednesday, December 2, 2026 - CappNotes]."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "$107.25",
+          "change": "-0.65 pts",
+          "pct": "-0.60%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms trimmed gains across mid-tier memory and optical networking nodes on subdued turnover, keeping the scanner locked under defensive rules until a high-volume Follow-Through Day registers [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls]."
+        }
+      ],
+      "sector_led_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "HUM",
+          "company": "Humana Inc.",
+          "sector": "Healthcare",
+          "industry": "Healthcare Plans",
+          "base_pattern": "Flat Base",
+          "base_stage": "Stage 1",
+          "price": "$436.10",
+          "pct": "+6.20%",
+          "action": "Vaulted past its horizontal resistance shelf on surging institutional volume to lead all S&P 500 gainers as healthcare climbed nearly 2% across the board [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+        },
+        {
+          "rank": 2,
+          "ticker": "MRNA",
+          "company": "Moderna, Inc.",
+          "sector": "Healthcare",
+          "industry": "Biotechnology",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "price": "$251.28",
+          "pct": "+5.35%",
+          "action": "Cleared its intermediate handle buy trigger on heavy block accumulation volume alongside Amgen (+3.55%) following solid tumor oncology pipeline updates [Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls, S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+        }
+      ],
+      "divergent_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "LII",
+          "company": "Lennox International Inc.",
+          "sector": "Industrials",
+          "industry": "Building Products & Equipment",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$354.31",
+          "pct": "+4.99%",
+          "action": "Completely uncoupled from broader index hesitation to blast past its near-term chart ceiling on expanding institutional accumulation volume [S&P 500 Top Movers for Dec. 2, 2026 | ChartMill.com]."
+        }
+      ],
+      "pre_breakout_watchlist": [
+        {
+          "rank": 1,
+          "ticker": "APH",
+          "company": "Amphenol Corporation",
+          "sector": "Technology",
+          "industry": "Electronic Components",
+          "base_pattern": "Flat Base",
+          "base_stage": "Stage 2",
+          "pivot_price": "",
+          "distance_to_pivot": "2.20%",
+          "telemetry": "The interconnect and sensor leader demonstrated strong relative insulation during Wednesday's semiconductor pullback, holding tightly above its 21-day exponential moving average. Daily trading volume dried up well below average as overhead supply remained tightly absorbed by tier-1 desks. Price action sits anchored a precise 2.20% below its primary horizontal buy pivot, keeping it squarely inside our strict 5% tracking filter."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
       "headline": "A sustained artificial intelligence and semiconductor rally propels Wall Street into December on a strong note, lifting the S&P 500 back above its 200-day moving average for the first time since mid-November [Stock Market News From Dec. 1, 2026 - Barron's]. Fixed-income desks recorded renewed selling pressure after stronger-than-expected ISM manufacturing (55.4) and October JOLTS job openings (7.74 million) fueled Federal Reserve rate-hike wagers, pushing the benchmark 10-year U.S. Treasury yield up 10 basis points to close at 5.05% [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ, Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal ...]. Concurrently, global energy benchmarks surged sharply following fresh Iranian attacks on commercial shipping in the Strait of Hormuz, lifting front-month international Brent crude futures up 4.8% to settle at $94.79 a barrel [Stock Market News, Dec. 1, 2026: Nasdaq Climbs as ... - WSJ].",
@@ -330,7 +432,9 @@
       "sector_led_breakouts": [],
       "divergent_breakouts": [],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
@@ -419,9 +523,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-24T20:00:00+00:00",
       "header": "Tuesday, November 24, 2026's Report",
@@ -1442,7 +1544,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-09T20:00:00+00:00",
       "header": "Monday, November 9, 2026's Report",
@@ -1506,9 +1610,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-06T20:00:00+00:00",
       "header": "Friday, November 6, 2026's Report",
@@ -5152,7 +5254,9 @@
           "telemetry": "🛡️ WATCHLIST RECOVERY. Responding directly to Oracle's explosive cloud data-center telemetry, the asset surged +3.40% on Friday. This powerful move fully repaired Thursday's handle breakdown, pulling the equity back up to sit exactly 2.8% below its primary $365.50 breakout pivot."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-10T20:00:00+00:00",
       "header": "Thursday, September 10, 2026's Report",
@@ -5258,9 +5362,7 @@
           "telemetry": "⚠️ UNDER INTENSE WATCH. Dropped -1.35% on Thursday as chipmakers dragged general tech architecture back down. The price is stretching the lower boundary of its handle layout, positioning the equity exactly 6.3% below its primary $365.50 trigger point. This violates our standard 5% tracking rule. However, because its Relative Strength line remains locked near peak absolute levels, it will be given a 24-hour grace period to defend its 50-day moving average or face deletion."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-09T20:00:00+00:00",
       "header": "Wednesday, September 9, 2026's Report",
