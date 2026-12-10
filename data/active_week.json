@@ -1,5 +1,119 @@
 [
   {
+    "timestamp": "2026-12-09T20:00:00+00:00",
+    "header": "Wednesday, December 9, 2026's Report",
+    "headline": "A dramatic final-hour turnaround in semiconductor and memory chip leaders erased a 1.4% intraday plunge to lift the S&P 500 (+0.01%) and Nasdaq Composite (+0.16%) into positive territory, as investors digested a unanimous 25 bps Federal Reserve rate hike and hawkish 2027 dot-plot projections. Fixed-income desks rallied despite the FOMC lifting its target federal funds range to 4.00%–4.25% and signaling two more quarter-point hikes next year, pushing the benchmark 10-year U.S. Treasury yield down roughly 5 to 7 basis points to settle near 4.94%–4.96%. Meanwhile, global energy benchmarks tumbled to multi-month lows as fourth-quarter IEA supply-surplus forecasts and rising Gulf production outweighed Strait of Hormuz tanker tensions, dragging front-month Brent crude futures down to settle at $88.16–$89.70 per barrel. (https://www.facebook.com/TheNationThailand/posts/brent-crude-fell-to-us-8970-a-barrel-on-december-9-2026-its-lowest-close-in-more/1615564787263516/), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855), (https://finance.yahoo.com/quote/BZ=F/history/), (https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html), (https://www.stl.news/stock-market-today-update-december-9-2026-430-pm-et/).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,258.07",
+        "change": "+0.99 pts",
+        "pct": "+0.01%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reversed sharply off an afternoon low of 7,157.31 following Chair Kevin Warsh's press conference to close marginally above Tuesday's mark, though muted aggregate turnover (3.09B vs. 4.99B prior) kept the index below its 200-day moving average without a Follow-Through Day. (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/), (https://sg.finance.yahoo.com/quote/%5EGSPC/history/)."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,063.38",
+        "change": "+37.28 pts",
+        "pct": "+0.16%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Erased a 1.5% intraday drop as surging chipmakers (MU +11.11%, SNPS +8.88%, AMD +4%+, NVDA +2%) offset declines in mega-cap software and consumer platforms (MSFT -4%, TSLA -4%, META -1.43%), remaining locked under defensive rules on below-average volume. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://stockanalysis.com/stocks/mu/history/), (https://www.morningstar.com/news/dow-jones/202612098756/nasdaq-composite-rises-016-to-2406338-data-talk), (https://www.investing.com/equities/facebook-inc-historical-data), (https://stockanalysis.com/stocks/snps/history/)."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,819.49",
+        "change": "+25.13 pts",
+        "pct": "+0.11%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Rebounded off its 23,573.48 session low as strength in basic materials (+1.25%) and industrials (+1.07%) outweighed post-FOMC selling in financials and retail on light institutional turnover. (https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://www.wsj.com/market-data/quotes/index/NYA/historical-prices)."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "",
+        "change": "-0.21 pts",
+        "pct": "-0.10%",
+        "distribution_days": 13,
+        "action": "~$216.77 (-0.21 pts / -0.10%). Holds at 13 Distribution Days (Total: 13 Distribution Days). Tracked broader intraday volatility—bouncing off its $216.78 session floor—while lighter-than-average turnover spared the equal-weight benchmark from adding distribution. (https://marketchameleon.com/Overview/RSP/Summary/), (https://seekingalpha.com/symbol/RSP/historical-price-quotes)."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "",
+        "change": "+0.17 pts",
+        "pct": "+0.16%",
+        "distribution_days": 17,
+        "action": "~$104.90 (+0.17 pts / +0.16%). Holds at 17 Distribution Days (Total: 17 Distribution Days). Mirrors the Nasdaq Composite's late-session recovery led by equal-weighted semiconductor constituents (MU, AMD, MRVL), staying pinned at maximum defensive lockdown until a high-volume FTD registers. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855)."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "MU",
+        "company": "Micron Technology, Inc.",
+        "sector": "",
+        "industry": "",
+        "base_pattern": "",
+        "base_stage": "",
+        "price": "",
+        "pct": "",
+        "action": ""
+      },
+      {
+        "rank": 2,
+        "ticker": "Memory",
+        "company": "Sector / Industry: Technology / Semiconductors",
+        "sector": "",
+        "industry": "",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "$739.08",
+        "pct": "+11.11%",
+        "action": "Exploded higher off its $664.65 open on 49.88M shares (~150% of its 20-day average volume) to clear its $731.58–$738.30 intermediate pivot resistance, leading the iShares Semiconductor ETF (SOXX +3%+) after the expiration of CHIPS Act subsidy buyback restrictions cleared the path for its board-approved share repurchase plan. (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html), (https://stockanalysis.com/stocks/mu/history/), (https://marketchameleon.com/articles/b/2026/12/9/micron-jumped-about-10-percent-and-traders-bought-its-calls-plus-sk-hynix)."
+      },
+      {
+        "rank": 3,
+        "ticker": "SNPS",
+        "company": "Synopsys, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (EDA / Chip Design)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$457.09",
+        "pct": "+8.88%",
+        "action": "Gapped up decisively above its $437.08 December 1 pivot ceiling on 2.76M shares (well above its ~1.9M average daily turnover) after delivering a fiscal Q4 earnings beat and raising FY27 adjusted profit and revenue guidance above Wall Street consensus. (https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/), (https://www.investors.com/), (https://stockanalysis.com/stocks/snps/history/)."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "COIN",
+        "company": "Coinbase Global, Inc.",
+        "sector": "Financials",
+        "industry": "Financial Data & Stock Exchanges (Digital Assets)",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 1",
+        "price": "$107.39",
+        "pct": "+8.84%",
+        "action": "Decoupled sharply from traditional banking weakness following the FOMC rate hike to clear its $103.96–$105.00 handle resistance alongside crypto-linked peers (Strategy, Mara Holdings) as Bitcoin stabilized near $50,000. (https://sg.finance.yahoo.com/quote/COIN/), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html), (https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/), (https://www.digrin.com/stocks/detail/COIN/price)."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$675.00",
+        "distance_to_pivot": "3.53%",
+        "telemetry": "Pulled back -1.43% to $651.17 (intraday range $639.75–$662.41) on light, below-average volume of 11.07M shares amid broad Magnificent 7 softness. Constructive low-volume digestion leaves META sitting 3.53% below its $675.00 primary horizontal buy pivot—remaining well inside our strict 5.00% pre-breakout proximity filter. (https://www.investing.com/equities/facebook-inc-historical-data), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855)."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T20:00:00+00:00",
     "header": "Tuesday, December 8, 2026's Report",
     "headline": "A powerful surge in enterprise software and post-quantum cybersecurity leaders lifted the Nasdaq Composite 0.84% and the S&P 500 0.48% to snap a two-day tech slide, even as semiconductor hardware lagged ahead of Wednesday's FOMC rate decision. Fixed-income markets held tight ahead of the Federal Reserve's final 2026 policy announcement—where futures price in an ~95% probability of a 25 bps rate hike—keeping the benchmark 10-year U.S. Treasury yield steady at 5.01%–5.03% following Tuesday's $39 billion 10-year note auction. Meanwhile, global energy benchmarks rebounded from three-day lows as persistent Strait of Hormuz supply-route tensions offset softer 2027 demand forecasts, pushing front-month Brent crude futures up 0.97% to settle at $90.76 per barrel. (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://x.com/marketsday/status/2130472313447686372), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22), (https://ceoeconomy.com/article/markets-wrap-2026-12-08), (https://www.stl.news/stock-market-today-update-december-8-2026-530-pm-et/).",
