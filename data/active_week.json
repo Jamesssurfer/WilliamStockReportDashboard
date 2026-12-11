@@ -1,5 +1,82 @@
 [
   {
+    "timestamp": "2026-12-10T20:00:00+00:00",
+    "header": "Thursday, December 10, 2026's Report",
+    "headline": "A severe liquidation wave across artificial intelligence infrastructure and semiconductor leaders sank the Nasdaq Composite 3.03% and the S&P 500 2.91%—putting the S&P 500 down 9.9% from its October record close—as Nscale's West Virginia data center construction halt compounded sticky 3.7% November CPI inflation and hawkish Federal Reserve rate fears. Fixed-income desks absorbed the in-line inflation report (+3.7% YoY headline CPI; +2.9% YoY core CPI) alongside rising jobless claims, keeping the benchmark 10-year U.S. Treasury yield steady near 4.91%–4.93%. Meanwhile, global energy benchmarks hovered near multi-month lows as ample 2027 supply projections offset ongoing tanker attacks in the Persian Gulf, leaving front-month Brent crude futures down 0.19%–0.31% to settle around $89.43–$89.53 per barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,046.57",
+        "change": "-211.50 pts",
+        "pct": "-2.91%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Suffering its third-worst session of 2026 with 94% of index constituents declining, the S&P 500 tumbled further below its 200-day moving average to sit on the brink of official 10% correction territory (-9.9% from its Oct 6 peak) on lighter-than-average aggregate turnover, keeping the distribution tally capped at 17 while invalidating the November 23 rally attempt."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "23,334.34",
+        "change": "-729.04 pts",
+        "pct": "-3.03%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Heavy institutional selling across AI chipmakers (NVDA -4.65% to -5%+, AMD -7%, INTC -6.65%) and neocloud operators (NBIS -10%, CRWV -6%) dragged the tech composite to its lowest close since late November, keeping maximum defensive lockdown rules firmly intact."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,149.50",
+        "change": "-669.99 pts",
+        "pct": "-2.81%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Industrial and data-center buildout bellwethers—spearheaded by Caterpillar (-8%)—pulled the broad NYSE board sharply lower alongside materials and financials, though subdued session turnover spared it from adding a formal distribution day."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$212.25",
+        "change": "-6.01 pts",
+        "pct": "-2.75%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Equal-weighted breadth suffered a broad sell-off across all 11 S&P sectors on light volume (2.80M shares vs. 11.03M 20-day average), confirming widespread risk-off liquidation rather than isolated mega-cap weakness."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "",
+        "change": "-3.18 pts",
+        "pct": "-3.03%",
+        "distribution_days": 17,
+        "action": "~$101.72 (-3.18 pts / -3.03%). Holds at 17 Distribution Days (Total: 17 Distribution Days). With roughly 95% of Nasdaq-100 constituents finishing in the red—including sharp reversals in memory/storage leaders (SNDK -7.70%, MU -3.97%) and optical networking (CIEN -11.61%) following an earnings miss—the equal-weight tech tracker remains pinned at maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "AVGO",
+        "company": "Broadcom Inc.",
+        "sector": "Technology",
+        "industry": "Semiconductors (Custom AI Accelerators & Infrastructure Software)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "$322.66",
+        "pct": "+1.99%",
+        "action": "Stood out as virtually the sole mega-cap semiconductor gainer on 55.45M shares (+108% above its 26.6M average daily volume), gapping up to an intraday high of $345.70 to test its $345.00–$346.06 horizontal resistance ceiling after reporting a 245% surge in Q4 AI semiconductor revenue ($22.3B), raising FY27 AI revenue guidance to $125 billion, and authorizing a $20 billion share buyback. (Note: Intraday fade off the $345.70 pivot high warrants watching for a decisive close above $346.15 before full position sizing.)."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$675.00",
+        "distance_to_pivot": "3.80%",
+        "telemetry": "Displayed notable relative strength during Thursday's market-wide rout, dipping just -0.28% to $649.34 while the Nasdaq fell over 3%. Tight handle consolidation leaves META sitting 3.80% below its $675.00 primary horizontal buy pivot, keeping it comfortably inside our strict 5.00% pre-breakout proximity filter ahead of its December 14 ex-dividend date and January 19 2-for-1 Class C stock split."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T20:00:00+00:00",
     "header": "Wednesday, December 9, 2026's Report",
     "headline": "A dramatic final-hour turnaround in semiconductor and memory chip leaders erased a 1.4% intraday plunge to lift the S&P 500 (+0.01%) and Nasdaq Composite (+0.16%) into positive territory, as investors digested a unanimous 25 bps Federal Reserve rate hike and hawkish 2027 dot-plot projections. Fixed-income desks rallied despite the FOMC lifting its target federal funds range to 4.00%–4.25% and signaling two more quarter-point hikes next year, pushing the benchmark 10-year U.S. Treasury yield down roughly 5 to 7 basis points to settle near 4.94%–4.96%. Meanwhile, global energy benchmarks tumbled to multi-month lows as fourth-quarter IEA supply-surplus forecasts and rising Gulf production outweighed Strait of Hormuz tanker tensions, dragging front-month Brent crude futures down to settle at $88.16–$89.70 per barrel. (https://www.facebook.com/TheNationThailand/posts/brent-crude-fell-to-us-8970-a-barrel-on-december-9-2026-its-lowest-close-in-more/1615564787263516/), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855), (https://finance.yahoo.com/quote/BZ=F/history/), (https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html), (https://www.stl.news/stock-market-today-update-december-9-2026-430-pm-et/).",
