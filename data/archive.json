@@ -1,6 +1,108 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-04T20:00:00+00:00",
+      "header": "Friday, December 4, 2026's Report",
+      "headline": "A steep sell-off across semiconductors and mega-cap artificial intelligence leaders drags the Nasdaq Composite down 2.37% and snaps the S&P 500's hold above its 200-day moving average, following reports of a delayed Nvidia 10-Q filing, OpenAI revenue shortfalls, and an unexpected November payrolls contraction. Fixed-income desks recorded a steady safe-haven bid after November Nonfarm Payrolls showed U.S. employers shed 6,000 jobs (versus expectations for +86,000), pulling the benchmark 10-year U.S. Treasury yield down 7 basis points to settle near 5.02%. Concurrently, global energy benchmarks retreated as rising U.S. crude inventories and 2027 oversupply concerns outweighed Persian Gulf maritime threats, dragging front-month international Brent crude futures down 1.41% to settle at $91.63 a barrel (with the spot contract at $91.44). (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html).",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,297.07",
+          "change": "-108.91 pts",
+          "pct": "-1.47%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark surrendered its 200-day moving average and wiped out early-December gains on aggregate exchange volume of 3.18 billion shares—falling well below Thursday's 5.47 billion turnover and the 20-day institutional baseline, sparing it from adding another distribution day. (https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://sg.finance.yahoo.com/quote/%5ESPX/history/)."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "24,186.78",
+          "change": "-586.24 pts",
+          "pct": "-2.37%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). A 6.40% plunge in the PHLX Semiconductor Index—led by near-8% drops in Nvidia, AMD, and Broadcom—dragged the tech-heavy composite sharply lower on subdued overall volume, keeping the index locked at maximum distribution levels without a confirmed Follow-Through Day. (https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://ceoeconomy.com/article/nyse-market-close-2026-12-04)."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "23,785.40",
+          "change": "-152.70 pts",
+          "pct": "-0.64%",
+          "distribution_days": 14,
+          "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The traditional board outperformed growth benchmarks on moderate turnover as gains across consumer staples, specialty retail, and telecom infrastructure cushioned cyclical and energy weakness. (https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05)."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$219.15",
+          "change": "-0.90 pts",
+          "pct": "-0.41%",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Broad market participation held up remarkably well beneath mega-cap tech liquidation, with S&P 500 advancing issues outnumbering decliners 282 to 218 on the session. (https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05)."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "$105.45",
+          "change": "-2.20 pts",
+          "pct": "-2.04%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Programmatic algorithms liquidated extended memory, optical networking, and power infrastructure names on lighter volume, keeping the scanner locked under defensive rules. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session)."
+        }
+      ],
+      "sector_led_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "FTNT",
+          "company": "Fortinet, Inc.",
+          "sector": "Technology",
+          "industry": "Software—Infrastructure",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "price": "",
+          "pct": "",
+          "action": "$173.57 (+5.46% / +8.3% intraday peak). Vaulted past its secondary resistance pivot on surging institutional accumulation volume alongside Akamai Technologies (+7.3%), extending cybersecurity's post-NSA-warning breakout run. (https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session), (https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05), (https://www.zacks.com/stock/news/3040007/stock-market-news-for-dec-4-2026)."
+        },
+        {
+          "rank": 2,
+          "ticker": "ULTA",
+          "company": "Ulta Beauty, Inc.",
+          "sector": "Consumer Cyclical",
+          "industry": "Specialty Retail",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$676.29",
+          "pct": "+6.26%",
+          "action": "Cleared its horizontal chart ceiling on expanding block volume after being named the NFL's first official beauty retail partner, pacing consumer discretionary gainers. (https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session)."
+        }
+      ],
+      "divergent_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "INTU",
+          "company": "Intuit Inc.",
+          "sector": "Technology",
+          "industry": "Software—Application",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$286.23",
+          "pct": "+5.04%",
+          "action": "Completely uncoupled from broader enterprise software and AI hardware liquidation—such as Oracle (-9.76%)—to reclaim intermediate resistance following its TurboTax Intelligence and tax-year 2026 service expansion launch. (https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session), (https://www.chartmill.com/news/F/Chartmill-59525-Most-Active-SP-500-Stocks-in-Dec-4-2026-Session)."
+        }
+      ],
+      "pre_breakout_watchlist": [
+        {
+          "rank": 1,
+          "ticker": "APH",
+          "company": "Amphenol Corporation",
+          "sector": "Technology",
+          "industry": "Electronic Components",
+          "base_pattern": "Flat Base",
+          "base_stage": "Stage 2",
+          "pivot_price": "",
+          "distance_to_pivot": "2.95%",
+          "telemetry": "Despite severe selling across electronic components and optical peers like Coherent (-7.27% to -9.5%), the interconnect and sensor leader absorbed institutional supply constructively while holding near its 21-day exponential moving average. Price action pulled back slightly to sit 2.95% below its primary horizontal buy pivot, remaining safely inside our strict 5.00% tracking filter. (https://www.chartmill.com/news/ACN/Chartmill-59522-SP-500-Top-Movers-Gainers-and-Losers-in-Dec-4-2026-US-Session), (https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05)."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-03T20:00:00+00:00",
       "header": "Thursday, December 3, 2026's Report",
       "headline": "A powerful surge across cybersecurity providers lifts the S&P 500 and Nasdaq Composite into positive territory after an urgent National Security Agency warning that artificial intelligence advances could crack current encryption standards—offsetting a 12% crash in Bitcoin and tense Senate testimony from Nvidia CEO Jensen Huang [Jensen Huang Faces Tough Questions - WSJ, Nasdaq gains despite slump in Nvidia shares - CNBC]. Fixed-income desks recorded a modest flight-to-safety coupon bid that offset initial jobless claims falling to 181,000 (their lowest level since 1969), pulling the benchmark 10-year U.S. Treasury yield down 1 basis point to settle at 5.06%. Concurrently, global energy benchmarks eased on broader risk-off sentiment despite ongoing Middle East tensions, pulling front-month international Brent crude futures down roughly 1.7% to settle near $93.75 a barrel [Perspective: Morning Commentary for December 3 - StoneX].",
@@ -394,7 +496,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -483,9 +587,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -1468,7 +1570,9 @@
           "telemetry": "The specialty retailer demonstrated strong relative strength by holding tightly above its 21-day exponential moving average despite the broader market dip. Daily trading volume dried up constructively as institutional supply remained tightly absorbed following recent earnings momentum. Price action sits anchored a precise 2.40% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-11T20:00:00+00:00",
       "header": "Wednesday, November 11, 2026's Report",
@@ -1557,9 +1661,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-10T20:00:00+00:00",
       "header": "Tuesday, November 10, 2026's Report",
