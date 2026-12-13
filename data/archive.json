@@ -1366,7 +1366,9 @@
           "telemetry": "The specialty retailer demonstrated exceptional relative strength by holding firm near $244.80 and defending its 21-day exponential moving average despite Monday's broad market sell-off. Daily trading volume remained tightly muted below average as institutional supply stayed locked up ahead of the holiday retail cycle. Price action sits anchored a precise 2.90% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-13T20:00:00+00:00",
       "header": "Friday, November 13, 2026's Report",
@@ -1468,9 +1470,7 @@
           "telemetry": "The specialty retailer demonstrated strong relative strength by holding tightly above its 21-day exponential moving average during Friday's tech-led pullback. Daily trading volume dried up constructively below average as institutional supply remained tightly absorbed ahead of the holiday retail cycle. Price action sits anchored a precise 2.15% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-12T20:00:00+00:00",
       "header": "Thursday, November 12, 2026's Report",
@@ -5246,7 +5246,9 @@
           "telemetry": "Eased back -1.15% as high-beta hardware felt the pre-Fed yield pinch. However, the price spread remained orderly along the lower edge of its handle layout. The Relative Strength (RS) line remains pinned at local highs, leaving the equity positioned 4.1% below its primary $365.50 handle trigger point."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-14T20:00:00+00:00",
       "header": "Monday, September 14, 2026's Report",
@@ -5352,9 +5354,7 @@
           "telemetry": "Held its ground beautifully following Friday's massive surge. The stock compressed sideways, losing just -0.10% on minimal trading activity. Its Relative Strength (RS) line remains anchored right at blue-sky highs, leaving the stock 2.9% below its primary $365.50 handle trigger."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-11T20:00:00+00:00",
       "header": "Friday, September 11, 2026's Report",
