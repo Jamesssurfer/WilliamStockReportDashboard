@@ -1468,7 +1468,9 @@
           "telemetry": "The specialty retailer demonstrated strong relative strength by holding tightly above its 21-day exponential moving average during Friday's tech-led pullback. Daily trading volume dried up constructively below average as institutional supply remained tightly absorbed ahead of the holiday retail cycle. Price action sits anchored a precise 2.15% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-12T20:00:00+00:00",
       "header": "Thursday, November 12, 2026's Report",
@@ -1570,9 +1572,7 @@
           "telemetry": "The specialty retailer demonstrated strong relative strength by holding tightly above its 21-day exponential moving average despite the broader market dip. Daily trading volume dried up constructively as institutional supply remained tightly absorbed following recent earnings momentum. Price action sits anchored a precise 2.40% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-11T20:00:00+00:00",
       "header": "Wednesday, November 11, 2026's Report",
