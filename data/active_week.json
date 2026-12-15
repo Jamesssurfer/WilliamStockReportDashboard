@@ -1,5 +1,107 @@
 [
   {
+    "timestamp": "2026-12-14T20:00:00+00:00",
+    "header": "Monday, December 14, 2026's Report",
+    "headline": "An afternoon reversal across mega-cap artificial intelligence chipmakers and big-bank shares erased a 1.4% intraday Nasdaq gain to drag the S&P 500 (-1.15%) below 7,000 into official 10% correction territory ahead of Oracle's post-close earnings. Fixed-income desks caught a steady bid as falling oil prices and caution ahead of this week's PPI and retail sales releases eased near-term rate jitters, pushing the benchmark 10-year U.S. Treasury yield down roughly 4 to 5 basis points to settle near 4.85%–4.86%. Meanwhile, global energy benchmarks hovered near four-month lows as softer demand expectations countered Middle East supply risks, leaving front-month Brent crude futures down 0.78% to settle at $84.11 per barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "6,984.58",
+        "change": "-81.59 pts",
+        "pct": "-1.15%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reversed morning gains to close at session lows—pushing the index more than 10% below its October 6 record high and invalidating Friday's short-lived rally attempt—though lighter aggregate turnover spared the benchmark from adding to its 17-day distribution cap."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "23,308.75",
+        "change": "-279.21 pts",
+        "pct": "-1.18%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Faded sharply from an early 1.4% advance as Nvidia (-3.1%) wiped out its post-November 20 reinstatement gains alongside declines in Meta Platforms (-4.0%) and Microsoft (-2.7%), keeping maximum defensive lockdown rules firmly in force."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "",
+        "change": "-207.33 pts",
+        "pct": "-0.90%",
+        "distribution_days": 14,
+        "action": "~22,828.45 (-207.33 pts / -0.90%). Holds at 14 Distribution Days (Total: 14 Distribution Days). Extended its pullback below key moving averages as money-center banks (JPMorgan -2.9%, Bank of America -2.4%) logged an 11th straight daily decline alongside weak breadth (1.93-to-1 decliners over advancers), though subdued volume prevented a distribution addition."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$210.23",
+        "change": "-1.68 pts",
+        "pct": "-0.79%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Outperformed the cap-weighted S&P 500 slightly as defensive utilities and power generators buffered losses in financials and industrials on moderate turnover."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$110.95",
+        "change": "+0.72 pts",
+        "pct": "+0.65%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Showed notable resilience against mega-cap chip drag—supported by gains in Datadog (+7.17%), Western Digital (+5.66%), and Tesla (+4.99%) on light turnover (183.6k shares)—while remaining locked under defensive boundaries until a confirmed Follow-Through Day registers."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "CEG",
+        "company": "Constellation Energy Corporation",
+        "sector": "Utilities",
+        "industry": "Independent Power Producers (Nuclear & Clean Baseload)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$239.41",
+        "pct": "+5.97%",
+        "action": "Reversed sharply off multi-week lows to reclaim intermediate chart resistance on heavy institutional volume alongside peer NRG Energy (NRG +4.96% to $101.57) and PG&E (PCG +5.78%) as investors rotated defensively into grid-power and utility operators."
+      },
+      {
+        "rank": 2,
+        "ticker": "NRG",
+        "company": "NRG Energy, Inc.",
+        "sector": "Utilities",
+        "industry": "Independent Power Producers",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 1",
+        "price": "$101.57",
+        "pct": "+4.96%",
+        "action": "Cleared the psychological $100.00 handle resistance on strong institutional accumulation as independent power utilities led S&P 500 defensive sector rotation."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "INCY",
+        "company": "Incyte Corporation",
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$124.26",
+        "pct": "+6.59%",
+        "action": "Decoupled decisively from broad healthcare and index weakness—while peer Bristol-Myers Squibb (-8.4%) tumbled on a late-stage trial failure—surging past intermediate resistance on heavy volume after releasing positive first-line myelofibrosis clinical data for INCA033989."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "ABNB",
+        "company": "Airbnb, Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Travel Services",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$197.87",
+        "distance_to_pivot": "4.17%",
+        "telemetry": "Held steady near $189.61–$189.76 during Monday's broad market sell-off, digesting Friday's analyst-upgrade rally tightly along the upper handle of its consolidation just 4.10%–4.17% below its $197.87 52-week high horizontal buy pivot, remaining squarely inside our strict 5.00% pre-breakout proximity filter."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T20:00:00+00:00",
     "header": "Friday, December 11, 2026's Report",
     "headline": "A sharp rebound across semiconductor leaders, mega-cap internet platforms, and airline carriers lifted the Nasdaq Composite 1.09% and the S&P 500 0.28% to snap Thursday's steep sell-off, though all major benchmarks still posted heavy weekly losses. Fixed-income desks edged slightly firmer as easing crude oil prices offset hawkish 2027 rate-hike remarks from Federal Reserve officials, nudging the benchmark 10-year U.S. Treasury yield down 1 to 3 basis points to settle at 4.89%–4.90%. Meanwhile, global energy benchmarks plunged roughly 6% to four-month lows after a U.S. House vote to curb military involvement in Iran and Israeli Prime Minister Benjamin Netanyahu's ouster eroded Middle East geopolitical risk premiums, dragging front-month Brent crude futures down to settle between $82.98 and $84.77 per barrel. (https://tradingeconomics.com/commodity/brent-crude-oil), (https://tradingeconomics.com/united-states/government-bond-yield), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://en.macromicro.me/series/354/10year-bond-yield), (https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-friday-12112026/616-eb9675aa-da88-4e3e-925a-3c5abc8d9c23), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil), (https://pro.thestreet.com/stock-market-today/stocks-rebound-broadly-at-midday-with-as-nine-of-11-sectors-higher).",
@@ -393,94 +495,5 @@
         "telemetry": "Extended Monday's breakout build by rising +1.54% to $660.62 (intraday high $669.30) on above-average turnover of 16.87M shares, tightening right along the upper handle lip to sit 2.13% below its $675.00 primary horizontal buy pivot—well inside our strict 5.00% pre-breakout threshold. (https://stockanalysis.com/stocks/meta/history/)."
       }
     ]
-  },
-  {
-    "timestamp": "2026-12-07T20:00:00+00:00",
-    "header": "Monday, December 7, 2026's Report",
-    "headline": "Wall Street opens the week under broad selling pressure as a delayed Nvidia quarterly filing disclosing internal control weaknesses, terminated Tesla–SpaceX merger talks, and a downward forecast for 2030 data-center capital expenditure drag the Nasdaq Composite down 1.49% and push the S&P 500 down 1.02% ahead of this week's Federal Reserve policy meeting. Fixed-income desks recorded a steady pre-FOMC bid ahead of a $58 billion 3-year Treasury note auction, easing the benchmark 10-year U.S. Treasury yield down 2 basis points to settle near 5.00%. Concurrently, international energy benchmarks retreated for a third consecutive session as Q4 global surplus projections and deep Saudi Aramco pricing discounts for Asian buyers outweighed fresh UKMTO tanker projectile warnings in the Strait of Hormuz, dragging front-month Brent crude futures down 1.90% to settle at $89.89 a barrel.",
-    "market_status": "",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,222.54",
-        "change": "-74.53 pts",
-        "pct": "-1.02%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). The benchmark extended Friday's break below its 200-day moving average to settle at its lowest close since November 25, though muted Monday institutional turnover spared the index from adding a fresh distribution day."
-      },
-      {
-        "name": "Nasdaq Composite (.IXIC)",
-        "value": "23,826.04",
-        "change": "-360.74 pts",
-        "pct": "-1.49%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Heavy liquidation across semiconductors—led by Nvidia (-5.72%), AMD (-4.98%), and SanDisk (-11.35%)—weighed on the composite on lighter overall volume compared to Friday's session, keeping the attempted rally locked under defensive rules without a Follow-Through Day."
-      },
-      {
-        "name": "NYSE Composite (.NYA)",
-        "value": "23,973.80",
-        "change": "-33.55 pts",
-        "pct": "-0.14%",
-        "distribution_days": 14,
-        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). The broader exchange held up considerably better than growth benchmarks as gains across cable communications, managed healthcare, and real estate cushioned industrial and tech drag."
-      },
-      {
-        "name": "Invesco S&P 500 Equal Weight (RSP)",
-        "value": "$217.78",
-        "change": "-2.00 pts",
-        "pct": "-0.91%",
-        "distribution_days": 13,
-        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Equal-weight large caps pulled back alongside broad market de-risking ahead of Wednesday's FOMC rate decision, though year-to-date relative strength continues outpacing cap-weighted benchmarks."
-      },
-      {
-        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
-        "value": "$103.90",
-        "change": "-1.55 pts",
-        "pct": "-1.47%",
-        "distribution_days": 17,
-        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Broad equal-weight tech distribution continued on subdued volume as AI server, memory, and power infrastructure components unwound prior gains."
-      }
-    ],
-    "sector_led_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "CHTR",
-        "company": "Charter Communications, Inc.",
-        "sector": "Communication Services",
-        "industry": "Telecom & Cable Services",
-        "base_pattern": "Double Bottom",
-        "base_stage": "Stage 1",
-        "price": "$160.02",
-        "pct": "+6.50%",
-        "action": "Surged past intermediate horizontal resistance on heavy institutional volume alongside broadband peers after management outlined a $2 billion operational transformation and subscriber growth strategy at the UBS Global Media and Communications Conference."
-      },
-      {
-        "rank": 2,
-        "ticker": "META",
-        "company": "Meta Platforms, Inc.",
-        "sector": "Communication Services",
-        "industry": "Internet Content & Information",
-        "base_pattern": "Cup-with-Handle",
-        "base_stage": "Stage 2",
-        "price": "",
-        "pct": "",
-        "action": "$650.60 (+3.98% / +4.43% intraday peak). Reclaimed its right-side handle pivot on 15.75 million shares—well above its 10.5M–13.6M recent daily average—decoupling cleanly from semiconductor and AI hardware liquidation as capital rotated into mega-cap digital advertising leaders."
-      }
-    ],
-    "divergent_breakouts": [
-      {
-        "rank": 1,
-        "ticker": "APP",
-        "company": "AppLovin Corporation",
-        "sector": "Technology",
-        "industry": "Software—Application",
-        "base_pattern": "Cup-with-Handle",
-        "base_stage": "Stage 2",
-        "price": "$408.20",
-        "pct": "+5.34%",
-        "action": "Completely defied broader technology sector selling to clear its secondary handle resistance ahead of Tuesday's fireside chat at the 55th Annual Nasdaq Investor Conference, building on post-SEC-investigation relief and aggressive share buybacks."
-      }
-    ],
-    "pre_breakout_watchlist": []
   }
 ]
