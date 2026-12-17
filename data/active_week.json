@@ -1,5 +1,119 @@
 [
   {
+    "timestamp": "2026-12-16T20:00:00+00:00",
+    "header": "Wednesday, December 16, 2026's Report",
+    "headline": "A sharp rebound across semiconductor leaders and AI cloud infrastructure stocks lifted the Nasdaq Composite 1.48% and the S&P 500 1.17% to snap a multi-day slide, propelled by U.S.–China chip export optimism and Apple's $8.5 billion memory deal with Micron Technology. Fixed-income desks edged firmer despite mixed retail sales and weak homebuilder sentiment, nudging the benchmark 10-year U.S. Treasury yield down 2 basis points to settle at 4.84%. Meanwhile, global energy benchmarks staged their strongest daily rally since November 5 after fresh drone and mine attacks on Gulf tankers coincided with an unexpected 2.1-million-barrel drop in U.S. commercial crude inventories, lifting front-month Brent crude futures 3.62% to settle at $86.18 per barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "6,974.08",
+        "change": "+80.62 pts",
+        "pct": "+1.17%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Rebounded off Tuesday's undercut low (6,893.46) to initiate Day 1 of a fresh rally attempt and push back into positive territory for 2026 (+1.9% YTD), though muted session volume (3.96B shares) kept the index beneath its 200-day moving average and locked under defensive rules until a Day 4+ Follow-Through Day registers."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "23,448.50",
+        "change": "+342.07 pts",
+        "pct": "+1.48%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reclaimed positive year-to-date ground (+0.9% YTD) to log Day 1 of an attempted rally as surging semiconductor and storage stocks (SOXX ~+7%, AMD +9%, ARM +9%, SNDK/WDC/STX +11%+) offset declines in crypto-linked equities (COIN -4%, MSTR -5.5%) on moderate volume (8.39B shares)."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "",
+        "change": "+215.98 pts",
+        "pct": "+0.96%",
+        "distribution_days": 14,
+        "action": "~22,713.63 (+215.98 pts / +0.96%). Holds at 14 Distribution Days (Total: 14 Distribution Days). Bounced alongside the broader market as gains in electronics manufacturing (JBL) and healthcare outweighed drags in airlines and energy on below-average institutional turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$208.96",
+        "change": "+1.52 pts",
+        "pct": "+0.73%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Tracked the cap-weighted rebound higher on light turnover (2.05M shares vs. 11.03M 20-day average) as equal-weighted cyclical and healthcare names stabilized off Tuesday's lows."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$110.41",
+        "change": "+1.81 pts",
+        "pct": "+1.67%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Outperformed the cap-weighted composite as equal-weighted semiconductor and AI cloud constituents (MU, AMD, ARM, CRWV) led Wednesday's bounce on subdued volume (223.5k shares vs. 263.1k average), remaining locked under maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "MU",
+        "company": "Micron Technology, Inc.",
+        "sector": "",
+        "industry": "",
+        "base_pattern": "",
+        "base_stage": "",
+        "price": "",
+        "pct": "",
+        "action": ""
+      },
+      {
+        "rank": 2,
+        "ticker": "Memory",
+        "company": "Sector / Industry: Technology / Semiconductors",
+        "sector": "",
+        "industry": "",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "",
+        "pct": "",
+        "action": "$782.48 (+5.28% to +7.9% intraday peak at $799.00). Blasted past its $764.42–$776.73 December resistance shelf on 21.68M shares—leading the iShares Semiconductor ETF (SOXX ~+7%) alongside Advanced Micro Devices (AMD +9%) and SanDisk (SNDK +11%+)—after Apple announced an $8.5 billion Virginia-manufactured memory supply deal and Micron expanded its share buyback authorization to $35.16 billion ahead of Thursday's post-close earnings."
+      },
+      {
+        "rank": 3,
+        "ticker": "CRWV",
+        "company": "CoreWeave, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (AI Cloud Compute)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$47.16",
+        "pct": "+14.35%",
+        "action": "Paced all Nasdaq-100 advancers by clearing its $46.94 December 9 intermediate resistance ceiling on 68.93M shares (+21% above its 57.0M average daily volume), buoyed by Baird analyst praise following its $4.3 billion loan facility close alongside AI cloud peer Nebius (NBIS +8%+)."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "JBL",
+        "company": "Jabil Inc.",
+        "sector": "Technology",
+        "industry": "Electronic Components & Manufacturing Services",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "",
+        "pct": "",
+        "action": "$277.48–$287.42 (+16.80% to +21.0%). Led all S&P 500 performers by gapping decisively above its $258.67–$263.12 early-December consolidation ceiling on surging institutional volume after delivering a massive fiscal Q1 beat ($12.5B net revenue, +51% YoY; $4.96 core EPS vs. $2.85 prior) and raising full-year FY27 revenue and EPS guidance sharply above consensus."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (Identity & Cybersecurity)",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$216.90",
+        "distance_to_pivot": "3.39%",
+        "telemetry": "Closed up +1.45% at $209.54 (intraday high $211.96) on controlled, below-average volume of 2.63M shares (vs. 4.90M average), digesting Tuesday's breakout build tightly along the upper handle of its base to sit 3.39% below its $216.90 primary horizontal buy pivot—remaining squarely inside our strict 5.00% pre-breakout proximity filter."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T20:00:00+00:00",
     "header": "Tuesday, December 15, 2026's Report",
     "headline": "A broad afternoon sell-off driven by sticky 4.9% core Producer Price Index inflation and renewed U.S. chip export restrictions on Nvidia sank the S&P 500 1.30% and the Nasdaq Composite 0.87%, erasing early gains sparked by Oracle's blockbuster earnings beat. Fixed-income desks edged slightly softer as hotter-than-expected wholesale core inflation reinforced Federal Reserve rate-hike expectations for 2027, nudging the benchmark 10-year U.S. Treasury yield up 1 basis point to 4.84%–4.90%. Meanwhile, global energy benchmarks tumbled to four-month lows as recovering Strait of Hormuz tanker transits, Saudi and Iraqi price discounts, and 2027 oversupply forecasts outweighed regional security risks, dragging front-month Brent crude futures down 3.44% to settle at $81.86 per barrel (CFD benchmark ~$83.18/bbl).",
