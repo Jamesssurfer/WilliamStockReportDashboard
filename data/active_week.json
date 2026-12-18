@@ -1,5 +1,107 @@
 [
   {
+    "timestamp": "2026-12-17T20:00:00+00:00",
+    "header": "Thursday, December 17, 2026's Report",
+    "headline": "A powerful second-day surge across semiconductor and artificial intelligence infrastructure leaders propelled the Nasdaq Composite 4.14% higher and lifted the S&P 500 3.19%—its second-best session of 2026—sparked by reports that Anthropic is lining up $17 billion in financing for Nvidia chip purchases. Fixed-income desks retreated alongside the risk-on equity rally and surging crude prices, pushing the benchmark 10-year U.S. Treasury yield up 9 basis points to settle at 4.99%. Meanwhile, global energy benchmarks jumped roughly 4% to two-week highs after maritime security sources reported drone and naval strikes on at least eight oil tankers across the Middle East within 24 hours, driving front-month Brent crude futures up 4.04% to settle at $89.66 per barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,196.60",
+        "change": "+222.52 pts",
+        "pct": "+3.19%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Posted its biggest two-day percentage advance since April 2025 to pull within 8% of its October 6 record peak on Day 2 of its attempted rally, though light institutional turnover (~3.3B shares vs. 3.96B prior) kept the index just shy of its 200-day moving average and locked under defensive rules ahead of Day 4 Follow-Through Day eligibility on Monday, December 21."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,420.18",
+        "change": "+971.68 pts",
+        "pct": "+4.14%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Rocketed higher on Day 2 of its attempted rally as Nvidia (+11.75% to $137.77), Arm Holdings (+12.77% to $192.60), and AMD (+11.60% to $507.18) led broad tech accumulation, though aggregate composite volume (8.38B shares) trailed Wednesday's 9.74B turnover and left maximum defensive boundaries intact."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,028.57",
+        "change": "+420.83 pts",
+        "pct": "+1.86%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Reclaimed the 23,000 level as 40 of 44 tracked large-cap constituents advanced, though subdued institutional turnover spared the broad board from distribution while awaiting high-volume FTD confirmation."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$212.57",
+        "change": "+3.61 pts",
+        "pct": "+1.73%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Erased its weekly losses in its strongest single-day advance since late November, though light ETF turnover (1.82M shares vs. 11.04M 20-day average) underscores that institutional breadth confirmation remains pending."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "",
+        "change": "+4.57 pts",
+        "pct": "+4.14%",
+        "distribution_days": 17,
+        "action": "~$114.98 (+4.57 pts / +4.14%). Holds at 17 Distribution Days (Total: 17 Distribution Days). Surged alongside equal-weighted semiconductor, memory, and software constituents (ARM, NVDA, AMD, WDC, STX) on Day 2 of its rally attempt, remaining pinned at maximum defensive lockdown until a Day 4+ Follow-Through Day registers."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "ARM",
+        "company": "Arm Holdings plc",
+        "sector": "Technology",
+        "industry": "Semiconductors (Processor IP & AI Edge Architecture)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 2",
+        "price": "$192.60",
+        "pct": "+12.77%",
+        "action": "Led all large-cap technology gainers and cleared intermediate resistance on surging institutional accumulation—pacing the PHLX Semiconductor Index (+8.65%) alongside Nvidia (+11.75%) and Marvell Technology (+11%+)—after announcing a strategic collaboration with Anthropic to connect AI agents directly with physical devices."
+      },
+      {
+        "rank": 2,
+        "ticker": "WDC",
+        "company": "Western Digital Corporation",
+        "sector": "Technology",
+        "industry": "Computer Hardware & Data Storage",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$380.03",
+        "pct": "+9.27%",
+        "action": "Built decisively on Wednesday's double-digit breakout to clear multi-week consolidation highs alongside enterprise storage peer Seagate Technology (STX +11%) and Micron Technology (MU +7%) ahead of Micron's post-close earnings."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "KMX",
+        "company": "CarMax, Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Auto & Truck Dealerships",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "",
+        "pct": "",
+        "action": "+13.90%. Decoupled sharply from housing and rate-sensitive consumer weakness (where homebuilder Lennar fell 5.5% on soft deliveries) to gap past intermediate resistance on heavy institutional volume after reporting stronger-than-expected quarterly earnings."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (Identity & Cybersecurity)",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "pivot_price": "$216.90",
+        "distance_to_pivot": "1.66%",
+        "telemetry": "Participated steadily in Thursday's software and security advance (~+1.8% to ~$213.30), tightening further along the upper handle of its multi-week consolidation to sit ~1.66% below its $216.90 primary horizontal buy pivot—well inside our strict 5.00% pre-breakout proximity filter."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T20:00:00+00:00",
     "header": "Wednesday, December 16, 2026's Report",
     "headline": "A sharp rebound across semiconductor leaders and AI cloud infrastructure stocks lifted the Nasdaq Composite 1.48% and the S&P 500 1.17% to snap a multi-day slide, propelled by U.S.–China chip export optimism and Apple's $8.5 billion memory deal with Micron Technology. Fixed-income desks edged firmer despite mixed retail sales and weak homebuilder sentiment, nudging the benchmark 10-year U.S. Treasury yield down 2 basis points to settle at 4.84%. Meanwhile, global energy benchmarks staged their strongest daily rally since November 5 after fresh drone and mine attacks on Gulf tankers coincided with an unexpected 2.1-million-barrel drop in U.S. commercial crude inventories, lifting front-month Brent crude futures 3.62% to settle at $86.18 per barrel.",
