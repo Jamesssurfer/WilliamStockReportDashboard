@@ -1479,7 +1479,9 @@
           "telemetry": "🚨 CRITICAL FILTER BREACH ALERT. The specialty retailer finally succumbed to broad index liquidation pressure, sliding -2.46% to close at $223.36 on lighter volume of 238,677 shares. This pullback pushes price action 5.48% below its primary buy point pivot, breaching our strict 5% proximity limit and forcing its immediate removal from the active watch array. (https://finance.yahoo.com/quote/FIVE/history/)."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -1569,9 +1571,7 @@
           "telemetry": "The specialty retailer demonstrated strong relative insulation by holding tightly near its 21-day exponential moving average despite a 3% sell-off across the broader consumer discretionary sector [Two Big Debuts Fail To Boost Stocks - WSJ]. Daily trading volume dried up well below average as institutional supply remained tightly absorbed alongside off-price peers Target and TJX [November 19, 2026 U.S. equities ended sharply lower on ...]. Price action sits anchored a precise 3.10% below its primary buy point pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
