@@ -1377,7 +1377,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-20T20:00:00+00:00",
       "header": "Friday, November 20, 2026's Report",
@@ -1479,9 +1481,7 @@
           "telemetry": "🚨 CRITICAL FILTER BREACH ALERT. The specialty retailer finally succumbed to broad index liquidation pressure, sliding -2.46% to close at $223.36 on lighter volume of 238,677 shares. This pullback pushes price action 5.48% below its primary buy point pivot, breaching our strict 5% proximity limit and forcing its immediate removal from the active watch array. (https://finance.yahoo.com/quote/FIVE/history/)."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -5260,7 +5260,9 @@
           "telemetry": "The absolute historical anchor of institutional supply control. As the broader market confirmed its new upward push, the asset advanced +0.12% on a textbook volume contraction (-38% below multi-week averages). Funds are completely locking up supply, refusing to release block structures. Sits perfectly tight, positioned a mere 0.03% below its $380.00 base pivot buy zone."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-21T20:00:00+00:00",
       "header": "Monday, September 21, 2026's Report",
@@ -5342,9 +5344,7 @@
           "telemetry": "Still the premier relative strength leader across the entire agent database. The asset printed a quiet, horizontal session (+0.05% change) on 48% below-average volume. This indicates complete institutional supply lock—fund managers refuse to liquidate blocks despite the macro correction. Sits exactly 0.10% below its $380.00 core base pivot."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-18T20:00:00+00:00",
       "header": "Friday, September 18, 2026's Report",
