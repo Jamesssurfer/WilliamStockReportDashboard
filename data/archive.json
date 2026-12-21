@@ -1,6 +1,108 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-14T20:00:00+00:00",
+      "header": "Monday, December 14, 2026's Report",
+      "headline": "An afternoon reversal across mega-cap artificial intelligence chipmakers and big-bank shares erased a 1.4% intraday Nasdaq gain to drag the S&P 500 (-1.15%) below 7,000 into official 10% correction territory ahead of Oracle's post-close earnings. Fixed-income desks caught a steady bid as falling oil prices and caution ahead of this week's PPI and retail sales releases eased near-term rate jitters, pushing the benchmark 10-year U.S. Treasury yield down roughly 4 to 5 basis points to settle near 4.85%–4.86%. Meanwhile, global energy benchmarks hovered near four-month lows as softer demand expectations countered Middle East supply risks, leaving front-month Brent crude futures down 0.78% to settle at $84.11 per barrel.",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "6,984.58",
+          "change": "-81.59 pts",
+          "pct": "-1.15%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reversed morning gains to close at session lows—pushing the index more than 10% below its October 6 record high and invalidating Friday's short-lived rally attempt—though lighter aggregate turnover spared the benchmark from adding to its 17-day distribution cap."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "23,308.75",
+          "change": "-279.21 pts",
+          "pct": "-1.18%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Faded sharply from an early 1.4% advance as Nvidia (-3.1%) wiped out its post-November 20 reinstatement gains alongside declines in Meta Platforms (-4.0%) and Microsoft (-2.7%), keeping maximum defensive lockdown rules firmly in force."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "",
+          "change": "-207.33 pts",
+          "pct": "-0.90%",
+          "distribution_days": 14,
+          "action": "~22,828.45 (-207.33 pts / -0.90%). Holds at 14 Distribution Days (Total: 14 Distribution Days). Extended its pullback below key moving averages as money-center banks (JPMorgan -2.9%, Bank of America -2.4%) logged an 11th straight daily decline alongside weak breadth (1.93-to-1 decliners over advancers), though subdued volume prevented a distribution addition."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$210.23",
+          "change": "-1.68 pts",
+          "pct": "-0.79%",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Outperformed the cap-weighted S&P 500 slightly as defensive utilities and power generators buffered losses in financials and industrials on moderate turnover."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "$110.95",
+          "change": "+0.72 pts",
+          "pct": "+0.65%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Showed notable resilience against mega-cap chip drag—supported by gains in Datadog (+7.17%), Western Digital (+5.66%), and Tesla (+4.99%) on light turnover (183.6k shares)—while remaining locked under defensive boundaries until a confirmed Follow-Through Day registers."
+        }
+      ],
+      "sector_led_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "CEG",
+          "company": "Constellation Energy Corporation",
+          "sector": "Utilities",
+          "industry": "Independent Power Producers (Nuclear & Clean Baseload)",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$239.41",
+          "pct": "+5.97%",
+          "action": "Reversed sharply off multi-week lows to reclaim intermediate chart resistance on heavy institutional volume alongside peer NRG Energy (NRG +4.96% to $101.57) and PG&E (PCG +5.78%) as investors rotated defensively into grid-power and utility operators."
+        },
+        {
+          "rank": 2,
+          "ticker": "NRG",
+          "company": "NRG Energy, Inc.",
+          "sector": "Utilities",
+          "industry": "Independent Power Producers",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 1",
+          "price": "$101.57",
+          "pct": "+4.96%",
+          "action": "Cleared the psychological $100.00 handle resistance on strong institutional accumulation as independent power utilities led S&P 500 defensive sector rotation."
+        }
+      ],
+      "divergent_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "INCY",
+          "company": "Incyte Corporation",
+          "sector": "Healthcare",
+          "industry": "Biotechnology",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "price": "$124.26",
+          "pct": "+6.59%",
+          "action": "Decoupled decisively from broad healthcare and index weakness—while peer Bristol-Myers Squibb (-8.4%) tumbled on a late-stage trial failure—surging past intermediate resistance on heavy volume after releasing positive first-line myelofibrosis clinical data for INCA033989."
+        }
+      ],
+      "pre_breakout_watchlist": [
+        {
+          "rank": 1,
+          "ticker": "ABNB",
+          "company": "Airbnb, Inc.",
+          "sector": "Consumer Cyclical",
+          "industry": "Travel Services",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "pivot_price": "$197.87",
+          "distance_to_pivot": "4.17%",
+          "telemetry": "Held steady near $189.61–$189.76 during Monday's broad market sell-off, digesting Friday's analyst-upgrade rally tightly along the upper handle of its consolidation just 4.10%–4.17% below its $197.87 52-week high horizontal buy pivot, remaining squarely inside our strict 5.00% pre-breakout proximity filter."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-11T20:00:00+00:00",
       "header": "Friday, December 11, 2026's Report",
       "headline": "A sharp rebound across semiconductor leaders, mega-cap internet platforms, and airline carriers lifted the Nasdaq Composite 1.09% and the S&P 500 0.28% to snap Thursday's steep sell-off, though all major benchmarks still posted heavy weekly losses. Fixed-income desks edged slightly firmer as easing crude oil prices offset hawkish 2027 rate-hike remarks from Federal Reserve officials, nudging the benchmark 10-year U.S. Treasury yield down 1 to 3 basis points to settle at 4.89%–4.90%. Meanwhile, global energy benchmarks plunged roughly 6% to four-month lows after a U.S. House vote to curb military involvement in Iran and Israeli Prime Minister Benjamin Netanyahu's ouster eroded Middle East geopolitical risk premiums, dragging front-month Brent crude futures down to settle between $82.98 and $84.77 per barrel. (https://tradingeconomics.com/commodity/brent-crude-oil), (https://tradingeconomics.com/united-states/government-bond-yield), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://en.macromicro.me/series/354/10year-bond-yield), (https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-friday-12112026/616-eb9675aa-da88-4e3e-925a-3c5abc8d9c23), (https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil), (https://pro.thestreet.com/stock-market-today/stocks-rebound-broadly-at-midday-with-as-nine-of-11-sectors-higher).",
@@ -394,7 +496,9 @@
           "telemetry": "Extended Monday's breakout build by rising +1.54% to $660.62 (intraday high $669.30) on above-average turnover of 16.87M shares, tightening right along the upper handle lip to sit 2.13% below its $675.00 primary horizontal buy pivot—well inside our strict 5.00% pre-breakout threshold. (https://stockanalysis.com/stocks/meta/history/)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-07T20:00:00+00:00",
       "header": "Monday, December 7, 2026's Report",
@@ -483,9 +587,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-04T20:00:00+00:00",
       "header": "Friday, December 4, 2026's Report",
@@ -5166,7 +5268,9 @@
           "telemetry": "The long-standing relative strength leader felt its first significant structural pullback in weeks, slipping -1.90% to close at $450.61 as programmatic baskets dragged defense lines. It currently sits 1.8% below its short-term triggers, but remains well within its macro base structure."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-22T20:00:00+00:00",
       "header": "Tuesday, September 22, 2026's Report",
@@ -5260,9 +5364,7 @@
           "telemetry": "The absolute historical anchor of institutional supply control. As the broader market confirmed its new upward push, the asset advanced +0.12% on a textbook volume contraction (-38% below multi-week averages). Funds are completely locking up supply, refusing to release block structures. Sits perfectly tight, positioned a mere 0.03% below its $380.00 base pivot buy zone."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-21T20:00:00+00:00",
       "header": "Monday, September 21, 2026's Report",
