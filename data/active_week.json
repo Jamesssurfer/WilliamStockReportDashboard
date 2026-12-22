@@ -1,5 +1,107 @@
 [
   {
+    "timestamp": "2026-12-21T20:00:00+00:00",
+    "header": "Monday, December 21, 2026's Report",
+    "headline": "Broad gains across mega-cap communication platforms, electric vehicle leaders, and power utilities lifted the S&P 500 0.66% and the Nasdaq Composite 0.32% to extend their winning streak to four consecutive sessions, even as Anthropic's Nasdaq-100 debut slump and chipmaker profit-taking tempered tech upside. Fixed-income desks retreated ahead of Wednesday's Personal Consumption Expenditures (PCE) inflation release and amid hawkish Federal Reserve commentary signaling potential early-2027 rate hikes, pushing the benchmark 10-year U.S. Treasury yield up 4 basis points to retake 5.02%. Meanwhile, global energy benchmarks climbed for a fourth straight session after fresh reports of tankers striking naval mines in the Strait of Hormuz outweighed Iranian export-rerouting headlines, lifting front-month Brent crude futures 0.66% to settle at $90.61 per barrel (March contract $88.59/bbl).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,349.16",
+        "change": "+47.83 pts",
+        "pct": "+0.66%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Extended its four-day rebound above 7,300 with 10 of 11 sectors advancing on Day 4 of its attempted rally, but light holiday-week turnover (2.97B shares vs. 8.88B on triple-witching Friday and well below the 20-day baseline) fell short of the volume expansion required to confirm a Follow-Through Day, keeping maximum defensive rules active."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC)",
+        "value": "24,968.76",
+        "change": "+80.58 pts",
+        "pct": "+0.32%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Finished just shy of the 25,000 handle on Day 4 of its attempted rally as gains in Alphabet (+2.71% to $290.15), Meta Platforms (+1%+), and Microsoft (+1%+) offset a -6.00% post-inclusion drop in Anthropic ($145.77) and chip equipment pullbacks (KLAC -5.24%, AMAT -5.03%, LRCX -4.70%) on light volume (7.78B shares), leaving FTD confirmation pending."
+      },
+      {
+        "name": "NYSE Composite (.NYA)",
+        "value": "23,384.65",
+        "change": "+152.08 pts",
+        "pct": "+0.65%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Outperformed the Nasdaq Composite as power generators, automakers (General Motors +6.64%, Ford +3.58%–4.76%), and aerospace leaders (Boeing +3%) drove broad cyclical participation on below-average institutional turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "value": "$214.79",
+        "change": "+0.56 pts",
+        "pct": "+0.26%",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Tracked higher on light volume (2.18M shares vs. 10.27M 20-day average) as equal-weighted utilities, energy, and industrial constituents cushioned weakness in consumer staples (-0.9%)."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+        "value": "$115.76",
+        "change": "-0.09 pts",
+        "pct": "-0.08%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Finished virtually flat on subdued volume (194.7k shares vs. 254.3k average) as equal-weighted strength in internet platforms (GOOGL, META, NFLX) balanced profit-taking across semiconductor equipment and memory (MU -1.64%)."
+      }
+    ],
+    "sector_led_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "VST",
+        "company": "Vistra Corp.",
+        "sector": "Utilities",
+        "industry": "Independent Power Producers (Nuclear & Grid Baseload)",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$148.89",
+        "pct": "+6.45%",
+        "action": "Surged past intermediate consolidation resistance on heavy institutional accumulation alongside nuclear/power utility peers after reaching a long-term nuclear power supply agreement with Amazon."
+      },
+      {
+        "rank": 2,
+        "ticker": "GM",
+        "company": "General Motors Company",
+        "sector": "Consumer Cyclical",
+        "industry": "Auto Manufacturers",
+        "base_pattern": "Cup-with-Handle",
+        "base_stage": "Stage 2",
+        "price": "$90.75",
+        "pct": "+6.64%",
+        "action": "Led S&P 500 automotive gainers alongside Ford Motor (F +3.58% to +4.76%) and Aptiv (APTV +4.40%) by clearing multi-week horizontal handle resistance on strong institutional volume."
+      }
+    ],
+    "divergent_breakouts": [
+      {
+        "rank": 1,
+        "ticker": "CSGP",
+        "company": "CoStar Group, Inc.",
+        "sector": "Real Estate",
+        "industry": "Real Estate Services & Data Analytics",
+        "base_pattern": "Double Bottom",
+        "base_stage": "Stage 1",
+        "price": "$32.60",
+        "pct": "+7.01%",
+        "action": "Paced all S&P 500 advancers and decoupled sharply from real estate/rate-sensitive headwinds (despite the 10-year yield retaking 5.02%) to clear intermediate base resistance on surging institutional accumulation."
+      }
+    ],
+    "pre_breakout_watchlist": [
+      {
+        "rank": 1,
+        "ticker": "PANW",
+        "company": "Palo Alto Networks, Inc.",
+        "sector": "Technology",
+        "industry": "Software—Infrastructure (Cybersecurity)",
+        "base_pattern": "Flat Base",
+        "base_stage": "Stage 2",
+        "pivot_price": "$503.50",
+        "distance_to_pivot": "2.03%",
+        "telemetry": "Extended Friday's breakout build by rising +1.19% to $493.26 (intraday high $501.66) on controlled turnover of 7.37M shares (vs. ~9.2M 20-day average), coiling tightly right along the upper edge of its multi-week consolidation just 2.03% below its $503.50 52-week high horizontal buy pivot—squarely inside our strict 5.00% pre-breakout proximity filter."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T20:00:00+00:00",
     "header": "Friday, December 18, 2026's Report",
     "headline": "A powerful triple-witching surge across cybersecurity, enterprise software, and mega-cap AI leaders propelled the Nasdaq Composite 1.92% higher and lifted the S&P 500 1.46% to reclaim 7,300—capping the S&P 500's strongest three-day advance since April 2025—even as Micron Technology fell post-earnings. Fixed-income desks held steady following the previous week's rate decisions from the Federal Reserve, ECB, and Bank of Japan, with the benchmark 10-year U.S. Treasury yield easing 1 basis point to settle at 4.98% as markets priced in an ~84% probability of another quarter-point Fed hike in January. Meanwhile, global energy benchmarks ticked modestly higher on persistent Persian Gulf shipping risks, lifting front-month Brent crude futures to settle near $90.00 per barrel.",
