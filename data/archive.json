@@ -1,6 +1,120 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-15T20:00:00+00:00",
+      "header": "Tuesday, December 15, 2026's Report",
+      "headline": "A broad afternoon sell-off driven by sticky 4.9% core Producer Price Index inflation and renewed U.S. chip export restrictions on Nvidia sank the S&P 500 1.30% and the Nasdaq Composite 0.87%, erasing early gains sparked by Oracle's blockbuster earnings beat. Fixed-income desks edged slightly softer as hotter-than-expected wholesale core inflation reinforced Federal Reserve rate-hike expectations for 2027, nudging the benchmark 10-year U.S. Treasury yield up 1 basis point to 4.84%–4.90%. Meanwhile, global energy benchmarks tumbled to four-month lows as recovering Strait of Hormuz tanker transits, Saudi and Iraqi price discounts, and 2027 oversupply forecasts outweighed regional security risks, dragging front-month Brent crude futures down 3.44% to settle at $81.86 per barrel (CFD benchmark ~$83.18/bbl).",
+      "market_status": "",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "6,893.78",
+          "change": "-90.80 pts",
+          "pct": "-1.30%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Failed to hold an early Oracle-fueled rebound as all 11 S&P 500 sectors closed lower—dragging the index 11.8% below its October 6 record peak—though lighter aggregate turnover spared the benchmark from adding to its 17-day distribution cap."
+        },
+        {
+          "name": "Nasdaq Composite (.IXIC)",
+          "value": "23,106.43",
+          "change": "-202.32 pts",
+          "pct": "-0.87%",
+          "distribution_days": 17,
+          "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Faded from an intraday high of 23,543.52 to push the composite back into negative year-to-date territory as Nvidia (-3.59% to $119.18, a fresh 52-week low) fell on suspended China AI chip shipments, keeping maximum defensive lockdown rules firmly in force."
+        },
+        {
+          "name": "NYSE Composite (.NYA)",
+          "value": "22,497.65",
+          "change": "-330.80 pts",
+          "pct": "-1.42%",
+          "distribution_days": 14,
+          "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Extended its multi-session slide further below its 50-day and 200-day moving averages as basic materials, biopharma (Pfizer -4.90%), and energy producers weighed heavily on broad NYSE breadth."
+        },
+        {
+          "name": "Invesco S&P 500 Equal Weight (RSP)",
+          "value": "$207.44",
+          "change": "-2.79 pts",
+          "pct": "-1.33%",
+          "distribution_days": 13,
+          "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Tracked the cap-weighted S&P 500's broad decline on moderate turnover (10.27M shares), confirming widespread institutional risk reduction across equal-weighted constituents."
+        },
+        {
+          "name": "Direxion Nasdaq-100 Equal Weight (QQQE)",
+          "value": "",
+          "change": "-0.97 pts",
+          "pct": "-0.87%",
+          "distribution_days": 17,
+          "action": "~$109.98 (-0.97 pts / -0.87%). Holds at 17 Distribution Days (Total: 17 Distribution Days). Offset steep drops in semiconductor equipment (AMAT, KLAC, LRCX) and storage (SNDK -3.76%) with strength in cloud software (OKTA, DDOG) and AMD (+1.78%), staying locked under defensive boundaries until a Day 4+ Follow-Through Day registers."
+        }
+      ],
+      "sector_led_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "ORCL",
+          "company": "Oracle Corporation",
+          "sector": "Technology",
+          "industry": "Software—Infrastructure (Cloud & Enterprise AI)",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$109.37",
+          "pct": "+10.87%",
+          "action": "Led all S&P 500 gainers by blasting past its $107.69 December 3 resistance ceiling on 71.12M shares (+99% above its 35.72M 50-day average volume) after reporting a 38% surge in fiscal Q2 revenue ($22.1B), 80% total cloud revenue growth, and full funding for its FY30 data center buildout."
+        },
+        {
+          "rank": 2,
+          "ticker": "NET",
+          "company": "Cloudflare, Inc.",
+          "sector": "Technology",
+          "industry": "Software—Infrastructure (Cloud Security & Edge Compute)",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "price": "",
+          "pct": "",
+          "action": "~$343.00 (+10.1%+). Surged off Monday's $311.54 close on heavy institutional accumulation alongside cloud software peers Okta (OKTA +6.68% to $209.44) and Datadog (DDOG +6.44% to $187.33) after announcing a landmark 7-year, $8.6 billion AI CPU compute and infrastructure contract."
+        }
+      ],
+      "divergent_breakouts": [
+        {
+          "rank": 1,
+          "ticker": "FLEX",
+          "company": "Flex Ltd.",
+          "sector": "Technology",
+          "industry": "Electronic Components & Manufacturing Services",
+          "base_pattern": "Double Bottom",
+          "base_stage": "Stage 1",
+          "price": "$76.00",
+          "pct": "+6.23%",
+          "action": "Decoupled sharply from broad hardware and industrial selling to reclaim intermediate chart resistance on strong institutional volume, pacing data-center power and rack-integration supply chain gainers."
+        }
+      ],
+      "pre_breakout_watchlist": [
+        {
+          "rank": 1,
+          "ticker": "ABNB",
+          "company": "🚨 CRITICAL FILTER BREACH ALERT — Airbnb, Inc.",
+          "sector": "Consumer Cyclical",
+          "industry": "Travel Services",
+          "base_pattern": "Cup-with-Handle (Stage 2) — REMOVED FROM ACTIVE WATCHLIST",
+          "base_stage": "",
+          "pivot_price": "$197.87",
+          "distance_to_pivot": "8.97%",
+          "telemetry": "Shares fell -3.00% to $180.12 amid broad consumer-cyclical selling, breaking below handle support and pushing ABNB 8.97% below its $197.87 52-week high horizontal buy pivot. This breaches our strict 5.00% proximity threshold and triggers automatic removal from the active watchlist."
+        },
+        {
+          "rank": 2,
+          "ticker": "OKTA",
+          "company": "Replacement Candidate — Okta, Inc.",
+          "sector": "Technology",
+          "industry": "Software—Infrastructure (Identity & Cybersecurity)",
+          "base_pattern": "Cup-with-Handle",
+          "base_stage": "Stage 2",
+          "pivot_price": "$216.90",
+          "distance_to_pivot": "3.45%",
+          "telemetry": "Vaulted +6.68% to $209.44 on strong institutional accumulation as agentic AI identity security demand accelerated, climbing right into the upper handle of its multi-week consolidation to sit ~3.45% below its primary horizontal buy pivot (~$216.90)—placing it squarely inside our 5.00% pre-breakout proximity filter."
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-14T20:00:00+00:00",
       "header": "Monday, December 14, 2026's Report",
       "headline": "An afternoon reversal across mega-cap artificial intelligence chipmakers and big-bank shares erased a 1.4% intraday Nasdaq gain to drag the S&P 500 (-1.15%) below 7,000 into official 10% correction territory ahead of Oracle's post-close earnings. Fixed-income desks caught a steady bid as falling oil prices and caution ahead of this week's PPI and retail sales releases eased near-term rate jitters, pushing the benchmark 10-year U.S. Treasury yield down roughly 4 to 5 basis points to settle near 4.85%–4.86%. Meanwhile, global energy benchmarks hovered near four-month lows as softer demand expectations countered Middle East supply risks, leaving front-month Brent crude futures down 0.78% to settle at $84.11 per barrel.",
@@ -394,7 +508,9 @@
           "telemetry": "Pulled back -1.43% to $651.17 (intraday range $639.75–$662.41) on light, below-average volume of 11.07M shares amid broad Magnificent 7 softness. Constructive low-volume digestion leaves META sitting 3.53% below its $675.00 primary horizontal buy pivot—remaining well inside our strict 5.00% pre-breakout proximity filter. (https://www.investing.com/equities/facebook-inc-historical-data), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855)."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-08T20:00:00+00:00",
       "header": "Tuesday, December 8, 2026's Report",
@@ -496,9 +612,7 @@
           "telemetry": "Extended Monday's breakout build by rising +1.54% to $660.62 (intraday high $669.30) on above-average turnover of 16.87M shares, tightening right along the upper handle lip to sit 2.13% below its $675.00 primary horizontal buy pivot—well inside our strict 5.00% pre-breakout threshold. (https://stockanalysis.com/stocks/meta/history/)."
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-07T20:00:00+00:00",
       "header": "Monday, December 7, 2026's Report",
@@ -5166,7 +5280,9 @@
           "telemetry": "Showed strong recovery characteristics following Wednesday's drop, ticking up +0.45% to close at $452.64. The asset continues to compress tightly along its short-term moving average lines, positioning its absolute proximity back to 1.35% below its core $380.00 buy trigger."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-23T20:00:00+00:00",
       "header": "Wednesday, September 23, 2026's Report",
@@ -5268,9 +5384,7 @@
           "telemetry": "The long-standing relative strength leader felt its first significant structural pullback in weeks, slipping -1.90% to close at $450.61 as programmatic baskets dragged defense lines. It currently sits 1.8% below its short-term triggers, but remains well within its macro base structure."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-22T20:00:00+00:00",
       "header": "Tuesday, September 22, 2026's Report",
