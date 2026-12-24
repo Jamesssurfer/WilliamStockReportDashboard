@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-23T20:00:00+00:00",
+    "header": "Wednesday, December 23, 2026's Report",
+    "headline": "A year-end rebound led by semiconductor recovery—highlighted by Nvidia (+3.6% to +4%) recouping Tuesday's losses—and a six-month U.S.–China trade truce extension lifted the Nasdaq Composite 1.14% and the S&P 500 0.82%, even as warm 3.8% November PCE inflation kept Federal Reserve rate-hike expectations alive. Fixed-income desks held virtually unchanged despite November Core PCE rising to 3.4% (3-year high) and headline PCE holding at 3.8% YoY, leaving the benchmark 10-year U.S. Treasury yield steady at 5.02%. Meanwhile, global energy benchmarks retreated sharply after President Trump signaled no immediate military action against Iran and U.S. crude inventories unexpectedly rose by 2.48 million barrels, dragging front-month Brent crude futures down 3.39%–3.45% to settle near $90.67–$90.72 per barrel. (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.canadianminingreport.com/blog/overnight-markets-december-23-2026-rare-earths-rally-on-asx-after-reuters-says-china-weighs-broader-export-curbs-oil-slips-after-trump-comments-on-iran-gold-holds-near-3-600-before-pce).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX). 7,378.44 (+60.37 pts / +0.82%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Advanced with all 11 sectors closing higher on Day 6 of its attempted rally, though subdued holiday-week turnover below the 20-day institutional baseline fell short of the volume surge required to confirm a Follow-Through Day, keeping defensive boundaries intact. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html)."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC). 25,028.96 (+282.98 pts / +1.14%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+3.6%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reclaimed the psychological 25,000 milestone on Day 6 of its attempted rally as Nvidia (+3.6% to +4%), Broadcom (+3%), and Anthropic (+11%) bounced back on lighter-than-average pre-Christmas volume, leaving FTD confirmation pending. (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927)."
+      },
+      {
+        "name": "NYSE Composite (.NYA). ~23,558.77 (+140.51 pts / +0.60%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+0.65%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Extended its steady climb alongside Dow Jones Industrial Average (+0.65% to 50,106.46) and Russell 2000 (+0.5%) gains as industrials, airlines, and healthcare outperformed on light holiday volume. (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-213131036.html)."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP). $215.03 (+0.51 pts / +0.24%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Edged higher on thin pre-holiday turnover (2.32M shares vs. 9.87M 20-day baseline), confirming constructive underlying breadth without triggering institutional accumulation signals. (https://finance.yahoo.com/quote/RSP/history/)."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE). ~$115.82 (+1.31 pts / +1.14%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+4.67%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Tracked the cap-weighted composite's rebound as equal-weighted chip, optical networking (COHR +4.67%), and server (SMCI +4.79%, DELL +3.18%) constituents rallied on light turnover, remaining locked at maximum defensive boundaries. (https://www.chartmill.com/news/SKYD/Chartmill-60182-SP-500-Top-Movers-Gainers-and-Decliners-in-Dec-23-2026-US-Session), (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html)."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-22T20:00:00+00:00",
     "header": "Tuesday, December 22, 2026's Report",
     "headline": "A sharp semiconductor sell-off triggered by sweeping Congressional AI chip-export controls and an S&P credit downgrade of Nvidia snapped the S&P 500 (-0.42%) and Nasdaq Composite (-1.08%) four-day winning streaks, even as the majority of S&P 500 stocks closed higher. Fixed-income desks held steady ahead of Wednesday morning's November Core PCE inflation release, leaving the benchmark 10-year U.S. Treasury yield unchanged at 5.02%–5.03%. Meanwhile, global energy benchmarks climbed for a fifth straight session as Strait of Hormuz vessel attacks and low U.S. Strategic Petroleum Reserve stockpiles outweighed Saudi export volume, lifting front-month Brent crude futures 0.92%–3.71% to settle between $91.44 and $93.97 per barrel. (https://ceoeconomy.com/article/markets-wrap-2026-12-22), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.canadianminingreport.com/blog/overnight-markets-december-22-2026-gold-slides-near-3-600-as-us-10-year-yield-retakes-5-percent-copper-holds-above-12-000-and-oil-steadies-near-91).",
