@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-24T20:00:00+00:00",
+    "header": "Thursday, December 24, 2026's Report",
+    "headline": "A broad holiday-eve advance—lifting 4 out of 5 S&P 500 stocks and kicking off the seasonal Santa Claus rally window—pushed the S&P 500 0.71% higher and the Nasdaq Composite 0.63% in an abbreviated 1:00 PM ET session, propelled by U.S.–China trade truce optimism and rebounding AI leaders. Fixed-income desks edged slightly softer ahead of the 2:00 PM ET bond market early close as Wednesday's warm 3.4% Core PCE inflation print kept Federal Reserve rate-hike expectations intact for 2027, nudging the benchmark 10-year U.S. Treasury yield up 1 basis point to 5.02%–5.03%. Meanwhile, global energy benchmarks reversed early losses to finish fractionally higher as fresh drone attacks on tankers off Oman and Kuwait offset Wednesday's unexpected U.S. crude inventory build, lifting front-month Brent crude futures 0.17% to settle at $90.80 per barrel (up 0.9% for the holiday-shortened week).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX). 7,430.93 (+52.49 pts / +0.71%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+1.8%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Reclaimed its 200-day moving average on Day 7 of its attempted rally (+1.8% weekly gain) with ~400 of 500 index stocks advancing, though thin pre-Christmas early-close turnover (1.19B shares vs. 4.01B prior) fell well below the 20-day institutional baseline, keeping defensive boundaries active until a high-volume Follow-Through Day registers."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC). 25,187.15 (+158.19 pts / +0.63%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+1.2%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Extended its advance above 25,000 on Day 7 of its attempted rally (+1.2% weekly gain) as Anthropic (+2.73% to a record $157.08), Nvidia (+1.15%), and ServiceNow (+2%+) led gains on abbreviated holiday volume (5.78B shares), leaving FTD confirmation pending."
+      },
+      {
+        "name": "NYSE Composite (.NYA). 23,745.47 (+166.46 pts / +0.71%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+0.86%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Tracked the Dow Jones Industrial Average (+0.86% to 50,539.15) higher as industrials, energy, and consumer discretionary leaders drove broad participation on light Christmas Eve turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP). $217.85 (+1.79 pts / +0.83%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Outperformed the cap-weighted S&P 500 on thin holiday-shortened volume (905.8k shares vs. 9.96M 20-day baseline), confirming healthy equal-weighted breadth across all 11 sectors without triggering institutional accumulation signals."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE). ~$116.55 (+0.73 pts / +0.63%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Advanced alongside equal-weighted software and storage constituents (NOW, GDDY, SNDK) on light pre-holiday volume, remaining locked at maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-23T20:00:00+00:00",
     "header": "Wednesday, December 23, 2026's Report",
     "headline": "A year-end rebound led by semiconductor recovery—highlighted by Nvidia (+3.6% to +4%) recouping Tuesday's losses—and a six-month U.S.–China trade truce extension lifted the Nasdaq Composite 1.14% and the S&P 500 0.82%, even as warm 3.8% November PCE inflation kept Federal Reserve rate-hike expectations alive. Fixed-income desks held virtually unchanged despite November Core PCE rising to 3.4% (3-year high) and headline PCE holding at 3.8% YoY, leaving the benchmark 10-year U.S. Treasury yield steady at 5.02%. Meanwhile, global energy benchmarks retreated sharply after President Trump signaled no immediate military action against Iran and U.S. crude inventories unexpectedly rose by 2.48 million barrels, dragging front-month Brent crude futures down 3.39%–3.45% to settle near $90.67–$90.72 per barrel. (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.canadianminingreport.com/blog/overnight-markets-december-23-2026-rare-earths-rally-on-asx-after-reuters-says-china-weighs-broader-export-curbs-oil-slips-after-trump-comments-on-iran-gold-holds-near-3-600-before-pce).",
