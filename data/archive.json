@@ -1516,7 +1516,9 @@
         }
       ],
       "pre_breakout_watchlist": []
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -1605,9 +1607,7 @@
         }
       ],
       "pre_breakout_watchlist": []
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -5304,7 +5304,9 @@
           "telemetry": "Exhibited world-class structural insulation on Tuesday, ticking up +0.15% to close at $453.32. Institutional desks completely refuse to unlock their block supply structures during index noise. Price compression remains visually flawless along short-term moving averages, pinning its absolute breakout proximity to a razor-thin 1.20% below its core $380.00 buy trigger."
         }
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-28T20:00:00+00:00",
       "header": "Monday, September 28, 2026's Report",
@@ -5394,9 +5396,7 @@
           "telemetry": "Still the premier relative strength leader across the active database context. The asset recorded a quiet, narrow session (-0.12% change) on 42% below-average volume. Institutional supply remains tightly locked up as funds refuse to sell blocks. Proximity sits at a razor-thin 0.35% below its core $380.00 breakout pivot."
         }
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-25T20:00:00+00:00",
       "header": "Friday, September 25, 2026's Report",
