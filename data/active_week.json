@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-28T20:00:00+00:00",
+    "header": "Monday, December 28, 2026's Report",
+    "headline": "Profit-taking across semiconductor leaders and geopolitical jitters following U.S. airstrikes on Cuban military facilities nudged the Nasdaq Composite down 0.38% and the S&P 500 0.16% to open the final trading week of 2026, even as defensive consumer staples and discount retailers outperformed. Fixed-income desks held steady ahead of light year-end economic releases, leaving the benchmark 10-year U.S. Treasury yield virtually unchanged at 5.02%–5.03%. Meanwhile, global energy benchmarks eased off early session highs as ample supply expectations offset Caribbean security headlines and persistent Strait of Hormuz tensions, pulling front-month Brent crude futures down 0.71% to settle at $90.15 per barrel.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX). 7,418.97 (-11.96 pts / -0.16%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Slipped marginally after snapping a two-week winning streak while holding above its 200-day moving average on Day 8 of its attempted rally, as thin holiday-week turnover below the 20-day institutional baseline spared the index from adding distribution and left Follow-Through Day confirmation pending."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC). 25,090.63 (-96.52 pts / -0.38%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "-8%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Rebounded off an early 1.2% drop to hold above the 25,000 milestone on Day 8 of its attempted rally as declines in Micron Technology, Qualcomm, Coinbase, and Moderna (-8%) outweighed late-day stabilization in select chip equipment makers on light volume, keeping maximum defensive rules active."
+      },
+      {
+        "name": "NYSE Composite (.NYA). ~23,712.30 (-33.17 pts / -0.14%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "-0.11%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Tracked the Dow Jones Industrial Average (-0.11% to 50,481.92) slightly lower as losses in cruise lines (CCL -1.9%, RCL -2.3%, NCLH -3.0%) and airlines offset strength in big-box retail and consumer staples on light pre-New Year turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP). ~$217.55 (-0.30 pts / -0.14%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Held steady near multi-week highs on thin year-end volume as equal-weighted defensive retail and staples constituents cushioned softness in speculative space and crypto equities."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE). ~$116.11 (-0.44 pts / -0.38%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+4.43%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Mirrored the Nasdaq Composite's mild pullback as gains in Dollar Tree (+4.43%) and Lam Research (+3.15%) balanced weakness across memory chips and software on light turnover, remaining locked at maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-24T20:00:00+00:00",
     "header": "Thursday, December 24, 2026's Report",
     "headline": "A broad holiday-eve advance—lifting 4 out of 5 S&P 500 stocks and kicking off the seasonal Santa Claus rally window—pushed the S&P 500 0.71% higher and the Nasdaq Composite 0.63% in an abbreviated 1:00 PM ET session, propelled by U.S.–China trade truce optimism and rebounding AI leaders. Fixed-income desks edged slightly softer ahead of the 2:00 PM ET bond market early close as Wednesday's warm 3.4% Core PCE inflation print kept Federal Reserve rate-hike expectations intact for 2027, nudging the benchmark 10-year U.S. Treasury yield up 1 basis point to 5.02%–5.03%. Meanwhile, global energy benchmarks reversed early losses to finish fractionally higher as fresh drone attacks on tankers off Oman and Kuwait offset Wednesday's unexpected U.S. crude inventory build, lifting front-month Brent crude futures 0.17% to settle at $90.80 per barrel (up 0.9% for the holiday-shortened week).",
