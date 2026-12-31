@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-30T20:00:00+00:00",
+    "header": "Wednesday, December 30, 2026's Report",
+    "headline": "Broad selling across mega-cap technology and semiconductor leaders—triggered by hawkish Federal Reserve December meeting minutes and reports that Anthropic cut off AI access to Tesla and SpaceX—dragged the S&P 500 down 0.84% and the Nasdaq Composite 0.83% for a third straight losing session, even as cybersecurity stocks surged to all-time highs. Fixed-income desks edged slightly firmer despite CME futures pricing in ~60% odds of quarter-point rate hikes in both January and March, nudging the benchmark 10-year U.S. Treasury yield down 1 basis point to settle at 5.06%. Meanwhile, global energy benchmarks tumbled nearly 5% to two-week lows after a steep industry-reported build in U.S. crude inventories overshadowed regional supply risks, dragging front-month Brent crude futures down 4.78% to settle at $85.10 per barrel (extending its December decline to 11.04%).",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX). 7,331.44 (-61.96 pts / -0.84%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Logged its third consecutive daily loss—falling further beneath its converging 50-day and 200-day moving averages on Day 10 of its attempted rally—as thin pre-New Year turnover (1.97B shares vs. 4.01B prior and well below the 20-day institutional baseline) spared the benchmark from adding distribution while leaving Follow-Through Day confirmation pending."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC). 24,729.82 (-206.51 pts / -0.83%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "-2.46%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Extended its pullback below the 25,000 milestone on Day 10 of its attempted rally as losses in Nvidia (-2.46% to $136.67), Lam Research (-2.97% to $175.84), Arm Holdings (-2.44% to $175.40), Meta Platforms (-2.34% to $705.19), and Alphabet (-1.2%) outweighed strong gains in cybersecurity and enterprise software on light year-end volume, keeping maximum defensive rules active."
+      },
+      {
+        "name": "NYSE Composite (.NYA). ~23,510.15 (-211.13 pts / -0.89%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "-0.98%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Tracked the Dow Jones Industrial Average (-0.98% to 49,962.51, slipping back below 50,000) lower as 36 of 44 tracked large-cap stocks declined alongside falling crude oil and industrial names on subdued holiday turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP). $215.38 (-2.00 pts / -0.92%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Pulled back on thin year-end volume (1.05M shares vs. 9.85M 20-day institutional baseline), confirming broad pre-holiday profit-taking across equal-weighted constituents without triggering heavy-volume distribution."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE). ~$114.45 (-0.96 pts / -0.83%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+2.11%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Mirrored the Nasdaq Composite's decline as surging cybersecurity constituents (OKTA, CRWD, PANW, FTNT) and Palantir (+2.11%) balanced weakness across semiconductor equipment and neocloud stocks (CRWV -4.68%) on light turnover, remaining locked at maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-29T20:00:00+00:00",
     "header": "Tuesday, December 29, 2026's Report",
     "headline": "Renewed selling across semiconductor and mega-cap technology leaders—led by Micron Technology (-4.54%) and Alphabet (-1.59%)—dragged the Nasdaq Composite down 0.61% and the S&P 500 0.34% for a second straight session as rising long-term Treasury yields weighed on growth valuations. Fixed-income desks retreated for a ninth consecutive day following tepid demand at Tuesday's $44 billion 7-year note auction and elevated January rate-hike odds, lifting the benchmark 10-year U.S. Treasury yield 3 basis points to settle at 5.06%. Meanwhile, global energy benchmarks pulled back from recent highs as ample supply forecasts outweighed ongoing Strait of Hormuz tanker attacks, dragging front-month Brent crude futures down 0.9%–2.5% to settle between $87.90 and $89.37 per barrel. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897), (https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html), (https://www.heygotrade.com/en/news/why-is-the-stock-market-down-chip-stocks-treasury-yields/), (https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data), (https://www.investorideas.com/news/2026/mining/12293-daily-gold-trading-report-tuesday-december-29-2026.asp).",
