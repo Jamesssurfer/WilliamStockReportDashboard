@@ -267,7 +267,9 @@
           "telemetry": "Extended Friday's breakout build by rising +1.19% to $493.26 (intraday high $501.66) on controlled turnover of 7.37M shares (vs. ~9.2M 20-day average), coiling tightly right along the upper edge of its multi-week consolidation just 2.03% below its $503.50 52-week high horizontal buy pivot—squarely inside our strict 5.00% pre-breakout proximity filter."
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-18T20:00:00+00:00",
       "header": "Friday, December 18, 2026's Report",
@@ -369,9 +371,7 @@
           "telemetry": ""
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-17T20:00:00+00:00",
       "header": "Thursday, December 17, 2026's Report",
@@ -1491,7 +1491,9 @@
           "telemetry": "The interconnect and sensor leader demonstrated strong relative resilience during Thursday's choppy semiconductor session, holding tightly above its 21-day exponential moving average. Daily trading volume dried up constructively below average as overhead supply remained tightly absorbed by tier-1 funds ahead of Friday's jobs report. Price action sits anchored a precise 1.85% below its primary horizontal buy pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
@@ -1593,9 +1595,7 @@
           "telemetry": "The interconnect and sensor leader demonstrated strong relative insulation during Wednesday's semiconductor pullback, holding tightly above its 21-day exponential moving average. Daily trading volume dried up well below average as overhead supply remained tightly absorbed by tier-1 desks. Price action sits anchored a precise 2.20% below its primary horizontal buy pivot, keeping it squarely inside our strict 5% tracking filter."
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
