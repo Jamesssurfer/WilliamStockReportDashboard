@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-31T20:00:00+00:00",
+    "header": "Thursday, December 31, 2026's Report",
+    "headline": "Broad selling across mega-cap technology and semiconductor leaders—compounded by spiking crude oil prices and surging Treasury yields after reports that the White House is weighing fresh military strikes on Iran—sank the Nasdaq Composite 0.96% and the S&P 500 0.90% in the final trading session of 2026, extending the major benchmarks' year-end losing streak to four consecutive sessions. Fixed-income desks sold off sharply ahead of the 2:00 PM ET bond market early close as renewed Middle East escalation fears and new 15% U.S. tariffs on refined copper imports stoked 2027 inflation and Fed rate-hike anxieties, driving the benchmark 10-year U.S. Treasury yield up roughly 14 basis points to end the year near 5.20%. Meanwhile, global energy benchmarks surged on renewed Persian Gulf conflict risks, propelling front-month Brent crude futures up 6.53%–7.13% to settle at $89.83–$90.33 per barrel to close out a volatile 2026.",
+    "market_status": "",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX). 7,265.61 (-65.83 pts / -0.90%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+6.1%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Logged its fourth straight daily loss—closing below its 50-day and 200-day moving averages on Day 11 of its attempted rally (2.14B shares vs. 4.12B prior) to finish 2026 up +6.1% YTD—as thin New Year's Eve turnover spared the benchmark from adding distribution while leaving Follow-Through Day confirmation pending entering 2027."
+      },
+      {
+        "name": "Nasdaq Composite (.IXIC). 24,493.17 (-236.65 pts / -0.96%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "+5.4%",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Extended its pullback below 24,500 on Day 11 of its attempted rally (5.89B shares vs. 7.90B prior) to wrap up 2026 with a +5.4% annual gain as declines in Anthropic (-5.65% to $144.70), Micron Technology (-2.61% to $680.03), and Nvidia (-1.33% to $134.85) weighed on tech, keeping maximum defensive lockdown rules intact."
+      },
+      {
+        "name": "NYSE Composite (.NYA). ~23,331.37 (-178.78 pts / -0.75%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "-0.88%",
+        "distribution_days": 14,
+        "action": "Holds at 14 Distribution Days (Total: 14 Distribution Days). Tracked the Dow Jones Industrial Average (-0.88% to 49,520.78, +3.0% YTD) lower as rate-sensitive cyclicals and financials offset surging energy and copper producers on light New Year's Eve turnover."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP). $213.32 (-2.06 pts / -0.96%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 13,
+        "action": "Holds at 13 Distribution Days (Total: 13 Distribution Days). Pulled back on subdued year-end volume (6.31M shares vs. 9.74M 20-day institutional baseline), confirming broad pre-holiday risk reduction without triggering heavy-volume distribution."
+      },
+      {
+        "name": "Direxion Nasdaq-100 Equal Weight (QQQE). $112.92 (-1.20 pts / -1.05%). O'Neil Action",
+        "value": "",
+        "change": "",
+        "pct": "",
+        "distribution_days": 17,
+        "action": "Holds at 17 Distribution Days (Total: 17 Distribution Days). Mirrored the Nasdaq Composite's decline on light holiday turnover (134.5k shares vs. 279.4k average) as equal-weighted chip and software constituents softened into the year-end close, remaining locked at maximum defensive boundaries."
+      }
+    ],
+    "sector_led_breakouts": [],
+    "divergent_breakouts": [],
+    "pre_breakout_watchlist": []
+  },
+  {
     "timestamp": "2026-12-30T20:00:00+00:00",
     "header": "Wednesday, December 30, 2026's Report",
     "headline": "Broad selling across mega-cap technology and semiconductor leaders—triggered by hawkish Federal Reserve December meeting minutes and reports that Anthropic cut off AI access to Tesla and SpaceX—dragged the S&P 500 down 0.84% and the Nasdaq Composite 0.83% for a third straight losing session, even as cybersecurity stocks surged to all-time highs. Fixed-income desks edged slightly firmer despite CME futures pricing in ~60% odds of quarter-point rate hikes in both January and March, nudging the benchmark 10-year U.S. Treasury yield down 1 basis point to settle at 5.06%. Meanwhile, global energy benchmarks tumbled nearly 5% to two-week lows after a steep industry-reported build in U.S. crude inventories overshadowed regional supply risks, dragging front-month Brent crude futures down 4.78% to settle at $85.10 per barrel (extending its December decline to 11.04%).",
